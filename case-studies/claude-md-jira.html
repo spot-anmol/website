@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How a dev team running on Claude Code made Jira ticket hygiene automatic with a shared CLAUDE.md, the Atlassian MCP, and PreToolUse hooks.">
+    <title>Case Study · Automating Jira Discipline with CLAUDE.md — Anmol Gupta</title>
+    <link rel="shortcut icon" href="../assets/images/favicon.png"/>
+    <link href="https://fonts.googleapis.com/css?family=Raleway:100,300,400,500,600,700,800,900" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../assets/css/font-awesome.css">
+    <link rel="stylesheet" href="../assets/css/templatemo-style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/article.css">
+  </head>
+  <body class="video-page">
+    <div id="video">
+      <header id="header">
+        <div class="container-fluid">
+          <div class="navbar">
+            <a href="../index.html" id="logo" title="Anmol Gupta Website">AG</a>
+            <div class="navigation-row">
+              <nav id="navigation">
+                <button type="button" class="navbar-toggle"><i class="fa fa-bars"></i></button>
+                <div class="nav-box navbar-collapse">
+                  <ul class="navigation-menu nav navbar-nav navbars" id="nav">
+                    <li><a href="../index.html#slide02">About Me</a></li>
+                    <li><a href="../index.html#slide03">Interests</a></li>
+                    <li><a href="../index.html#slide04">Skills</a></li>
+                    <li><a href="../index.html#experience">Experience</a></li>
+                    <li><a href="../index.html#slide05">Projects</a></li>
+                    <li><a href="../index.html#slide06">Testimonials</a></li>
+                    <li><a href="../index.html#slide07">Contact Me</a></li>
+                    <li class="active"><a href="../pages/blog.html">Blogs</a></li>
+                  </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </header>
+      <video autoplay muted loop playsinline id="myVideo">
+        <source src="../assets/images/video-bg.mp4" type="video/mp4">
+      </video>
+    <main class="article">
+      <div class="wrap">
+        <p class="eyebrow">Case Study &middot; August 2026</p>
+        <h1 class="article-title">Automating Jira Discipline with a Shared CLAUDE.md</h1>
+        <div class="accent-rule"></div>
+        <p class="lead">How a dev team running on Claude Code made ticket hygiene automatic — not a chore.</p>
+        <figure class="hero"><img src="../assets/images/pic01.jpg" alt=""></figure>
+
+        <div class="article-body">
+          <p><strong>Problem.</strong> My development team runs entirely on Claude Code, but Jira discipline &mdash; linking work to the right hierarchy, keeping statuses honest, mapping tickets to product initiatives &mdash; was manual and inconsistent. It cost lead time and quietly turned me into a hygiene cop instead of a builder.</p>
+          <p><strong>What I built.</strong> A shared <code>CLAUDE.md</code> that encodes the team&rsquo;s ticketing rules as first-class instructions every engineer&rsquo;s agent inherits, wired into Jira through the Atlassian MCP connector, with an optional <code>PreToolUse</code> hook that gates actions so the hierarchy can&rsquo;t drift.</p>
+          <p><strong>How it works.</strong> The convention lives in one versioned file the whole team shares. The MCP gives each agent read/write access to Jira. The hook enforces the rules at the moment work happens &mdash; so tickets get created, linked and updated as a byproduct of coding, rather than reconstructed afterward.</p>
+          <p><strong>Impact.</strong> Ticket discipline became uniform and automatic across the team, the PM overhead of chasing hygiene largely disappeared, and the workflow is now a reusable system rather than tribal knowledge &mdash; it doesn&rsquo;t depend on any single person to hold it together.</p>
+          <p><strong>Stack:</strong> Claude Code &middot; Atlassian (Jira) MCP &middot; shared CLAUDE.md conventions &middot; PreToolUse hooks.</p>
+        </div>
+
+        <a class="btn-back" href="../pages/blog.html">&larr; Back to all</a>
+      </div>
+    </main>
+      <div id="social-icons">
+        <div class="text-right">
+          <ul class="social-icons">
+            <li><a href="https://www.facebook.com/madpysch" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="https://twitter.com/guptaji94" title="Twitter"><i class="fa fa-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/spot-anmol/" title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
+            <li><a href="https://github.com/anmol94gupta" title="Github"><i class="fa fa-github"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/js/jquery.js"></script>
+    <script>
+      jQuery(function ($) {
+        $(document).on('click', '.navbar-toggle', function () {
+          $('.navbar-collapse').slideToggle(300);
+        }).on('click', '.navigation-menu > li > a', function () {
+          if (window.matchMedia('(max-width: 991px)').matches) {
+            $('.navbar-collapse').slideUp(300);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

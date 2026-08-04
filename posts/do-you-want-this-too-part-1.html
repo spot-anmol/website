@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A few chat-app feature ideas — group-specific locks, preserving message order on forward, reordering photos, and forwarding photo captions.">
+    <title>Do You Want This Too? Part 1 — Anmol Gupta</title>
+    <link rel="shortcut icon" href="../assets/images/favicon.png"/>
+    <link href="https://fonts.googleapis.com/css?family=Raleway:100,300,400,500,600,700,800,900" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../assets/css/font-awesome.css">
+    <link rel="stylesheet" href="../assets/css/templatemo-style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/article.css">
+  </head>
+  <body class="video-page">
+    <div id="video">
+      <header id="header">
+        <div class="container-fluid">
+          <div class="navbar">
+            <a href="../index.html" id="logo" title="Anmol Gupta Website">AG</a>
+            <div class="navigation-row">
+              <nav id="navigation">
+                <button type="button" class="navbar-toggle"><i class="fa fa-bars"></i></button>
+                <div class="nav-box navbar-collapse">
+                  <ul class="navigation-menu nav navbar-nav navbars" id="nav">
+                    <li><a href="../index.html#slide02">About Me</a></li>
+                    <li><a href="../index.html#slide03">Interests</a></li>
+                    <li><a href="../index.html#slide04">Skills</a></li>
+                    <li><a href="../index.html#experience">Experience</a></li>
+                    <li><a href="../index.html#slide05">Projects</a></li>
+                    <li><a href="../index.html#slide06">Testimonials</a></li>
+                    <li><a href="../index.html#slide07">Contact Me</a></li>
+                    <li class="active"><a href="../pages/blog.html">Blogs</a></li>
+                  </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </header>
+      <video autoplay muted loop playsinline id="myVideo">
+        <source src="../assets/images/video-bg.mp4" type="video/mp4">
+      </video>
+    <main class="article">
+      <div class="wrap">
+        <p class="eyebrow">April 17, 2021</p>
+        <h1 class="article-title">Do You Want This Too? Part 1</h1>
+        <div class="accent-rule"></div>
+        <figure class="hero"><img src="https://images.unsplash.com/photo-1553905346-3b6e399115b4?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80" alt=""></figure>
+
+        <div class="article-body">
+          <p>Would you also like to have the following features in these chat apps? Take a look.</p>
+          <ol>
+            <li><strong>Lock a specific group.</strong> Though there are fingerprint or face locks on the whole app now, a group-specific pin lock facility would be fantastic. For instance, locking an all-guys/girls group.</li>
+            <li><strong>Maintain the order.</strong> When I send a few messages to one person and then want to forward the same to someone else, as soon as I select all the messages and forward them, the order gets jumbled. Keeping the same order when forwarded would save quite some time for users.</li>
+            <li><strong>Reordering photos.</strong> After selecting multiple photos to send, reordering them becomes a problem. One has to switch between app and gallery to set the correct order. The same could be done inside the app itself.</li>
+            <li><strong>Where is the text?</strong> After sending a photo and writing some text with it, if I forward that message to someone else, only the photo gets forwarded and not the text. It would be great if both got forwarded at the same time.</li>
+          </ol>
+          <p>Just a few observations — I believe if turned into features they would make life easier for a lot of users.</p>
+          <p class="tags">#whatsapp #signalapp #telegram</p>
+        </div>
+
+        <a class="btn-back" href="../pages/blog.html">&larr; Back to all</a>
+      </div>
+    </main>
+      <div id="social-icons">
+        <div class="text-right">
+          <ul class="social-icons">
+            <li><a href="https://www.facebook.com/madpysch" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="https://twitter.com/guptaji94" title="Twitter"><i class="fa fa-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/spot-anmol/" title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
+            <li><a href="https://github.com/anmol94gupta" title="Github"><i class="fa fa-github"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/js/jquery.js"></script>
+    <script>
+      jQuery(function ($) {
+        $(document).on('click', '.navbar-toggle', function () {
+          $('.navbar-collapse').slideToggle(300);
+        }).on('click', '.navigation-menu > li > a', function () {
+          if (window.matchMedia('(max-width: 991px)').matches) {
+            $('.navbar-collapse').slideUp(300);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

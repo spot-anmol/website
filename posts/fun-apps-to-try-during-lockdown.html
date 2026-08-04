@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Like building things? Here are some fun apps to try during lockdown — a to-do app, a drag-and-drop list, a user admin dashboard and a Trello clone.">
+    <title>Fun Apps to Try During Lockdown — Anmol Gupta</title>
+    <link rel="shortcut icon" href="../assets/images/favicon.png"/>
+    <link href="https://fonts.googleapis.com/css?family=Raleway:100,300,400,500,600,700,800,900" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../assets/css/font-awesome.css">
+    <link rel="stylesheet" href="../assets/css/templatemo-style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/article.css">
+  </head>
+  <body class="video-page">
+    <div id="video">
+      <header id="header">
+        <div class="container-fluid">
+          <div class="navbar">
+            <a href="../index.html" id="logo" title="Anmol Gupta Website">AG</a>
+            <div class="navigation-row">
+              <nav id="navigation">
+                <button type="button" class="navbar-toggle"><i class="fa fa-bars"></i></button>
+                <div class="nav-box navbar-collapse">
+                  <ul class="navigation-menu nav navbar-nav navbars" id="nav">
+                    <li><a href="../index.html#slide02">About Me</a></li>
+                    <li><a href="../index.html#slide03">Interests</a></li>
+                    <li><a href="../index.html#slide04">Skills</a></li>
+                    <li><a href="../index.html#experience">Experience</a></li>
+                    <li><a href="../index.html#slide05">Projects</a></li>
+                    <li><a href="../index.html#slide06">Testimonials</a></li>
+                    <li><a href="../index.html#slide07">Contact Me</a></li>
+                    <li class="active"><a href="../pages/blog.html">Blogs</a></li>
+                  </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </header>
+      <video autoplay muted loop playsinline id="myVideo">
+        <source src="../assets/images/video-bg.mp4" type="video/mp4">
+      </video>
+    <main class="article">
+      <div class="wrap">
+        <p class="eyebrow">July 22, 2020</p>
+        <h1 class="article-title">Fun Apps to Try During Lockdown</h1>
+        <div class="accent-rule"></div>
+        <figure class="hero"><img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80" alt=""></figure>
+
+        <div class="article-body">
+          <p>Do you like building things? Here are some fun apps you can try during lockdown:</p>
+          <ul>
+            <li><a href="https://todomvc.com/examples/react/#/">To-do App</a> — React</li>
+            <li><a href="https://github.com/atlassian/react-beautiful-dnd">A drag-and-drop list</a></li>
+            <li><a href="https://github.com/indreklasn/laravel-5.4-crud-example">User admin dashboard</a></li>
+            <li><a href="https://github.com/indreklasn/simple-trello">Trello clone</a> — React</li>
+          </ul>
+        </div>
+
+        <a class="btn-back" href="../pages/blog.html">&larr; Back to all</a>
+      </div>
+    </main>
+      <div id="social-icons">
+        <div class="text-right">
+          <ul class="social-icons">
+            <li><a href="https://www.facebook.com/madpysch" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="https://twitter.com/guptaji94" title="Twitter"><i class="fa fa-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/spot-anmol/" title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
+            <li><a href="https://github.com/anmol94gupta" title="Github"><i class="fa fa-github"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/js/jquery.js"></script>
+    <script>
+      jQuery(function ($) {
+        $(document).on('click', '.navbar-toggle', function () {
+          $('.navbar-collapse').slideToggle(300);
+        }).on('click', '.navigation-menu > li > a', function () {
+          if (window.matchMedia('(max-width: 991px)').matches) {
+            $('.navbar-collapse').slideUp(300);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

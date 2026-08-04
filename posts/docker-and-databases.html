@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Can Docker run a database? A short, practical note on volumes, bind mounts, EFS, and when a managed DB is the better call.">
+    <title>Docker and Databases — Anmol Gupta</title>
+    <link rel="shortcut icon" href="../assets/images/favicon.png"/>
+    <link href="https://fonts.googleapis.com/css?family=Raleway:100,300,400,500,600,700,800,900" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../assets/css/font-awesome.css">
+    <link rel="stylesheet" href="../assets/css/templatemo-style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/article.css">
+  </head>
+  <body class="video-page">
+    <div id="video">
+      <header id="header">
+        <div class="container-fluid">
+          <div class="navbar">
+            <a href="../index.html" id="logo" title="Anmol Gupta Website">AG</a>
+            <div class="navigation-row">
+              <nav id="navigation">
+                <button type="button" class="navbar-toggle"><i class="fa fa-bars"></i></button>
+                <div class="nav-box navbar-collapse">
+                  <ul class="navigation-menu nav navbar-nav navbars" id="nav">
+                    <li><a href="../index.html#slide02">About Me</a></li>
+                    <li><a href="../index.html#slide03">Interests</a></li>
+                    <li><a href="../index.html#slide04">Skills</a></li>
+                    <li><a href="../index.html#experience">Experience</a></li>
+                    <li><a href="../index.html#slide05">Projects</a></li>
+                    <li><a href="../index.html#slide06">Testimonials</a></li>
+                    <li><a href="../index.html#slide07">Contact Me</a></li>
+                    <li class="active"><a href="../pages/blog.html">Blogs</a></li>
+                  </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </header>
+      <video autoplay muted loop playsinline id="myVideo">
+        <source src="../assets/images/video-bg.mp4" type="video/mp4">
+      </video>
+    <main class="article">
+      <div class="wrap">
+        <p class="eyebrow">September 16, 2020</p>
+        <h1 class="article-title">Docker and Databases</h1>
+        <div class="accent-rule"></div>
+        <figure class="hero"><img src="https://images.unsplash.com/photo-1533750204176-3b0d38e9ac1e?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80" alt=""></figure>
+
+        <div class="article-body">
+          <p>These days containerisation is becoming increasingly common but is the same possible for databases? Does Docker support running a database?</p>
+          <p>I am sure the same question might have crossed your minds as well, not to worry as I have summarised it already for you all.</p>
+          <p>The data inside a container is ephemeral which makes running stateful workloads difficult. However Docker provides tools (volume &amp; bind mounts) that help in dealing with the state, allowing mounting a location on the host machine to a location in the container where one can store a Database.</p>
+          <p>How to do it? Simple, just the following:</p>
+          <ol>
+            <li><code>docker volume create my-volume</code></li>
+            <li><code>docker run --mount source=my-volume,target=/app</code></li>
+            <li><code>docker run ~/nginxlogs:/var/log/nginx</code></li>
+          </ol>
+          <p>In AWS, it can be done with EFS (<a href="https://aws.amazon.com/blogs/compute/using-amazon-efs-to-persist-data-from-amazon-ecs-containers/">Details</a>). Though Docker provides easy scaling, easier CI/CD, codification of the infrastructure, it is not usually recommended for database workloads as the complications exceed the benefits (in production environments). At development stages the same can prove to be useful to test and try different DB variations.</p>
+          <p>In summary, to save yourself from unnecessary complications, running the DB on a standard VPS or using AWS RDS would be a better choice (<a href="https://aws.amazon.com/rds/">LINK</a>).</p>
+        </div>
+
+        <a class="btn-back" href="../pages/blog.html">&larr; Back to all</a>
+      </div>
+    </main>
+      <div id="social-icons">
+        <div class="text-right">
+          <ul class="social-icons">
+            <li><a href="https://www.facebook.com/madpysch" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="https://twitter.com/guptaji94" title="Twitter"><i class="fa fa-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/spot-anmol/" title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
+            <li><a href="https://github.com/anmol94gupta" title="Github"><i class="fa fa-github"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/js/jquery.js"></script>
+    <script>
+      jQuery(function ($) {
+        $(document).on('click', '.navbar-toggle', function () {
+          $('.navbar-collapse').slideToggle(300);
+        }).on('click', '.navigation-menu > li > a', function () {
+          if (window.matchMedia('(max-width: 991px)').matches) {
+            $('.navbar-collapse').slideUp(300);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
