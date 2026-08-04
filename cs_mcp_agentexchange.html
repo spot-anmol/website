@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Anmol Gupta - Case Study : An MCP Server for Salesforce AgentExchange</title>
+		<link rel="shortcut icon" href="images/favicon.png"/>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="blogs/assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="blogs/assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="blogs.html">Blogs &amp; Case Studies</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<section class="post">
+								<header class="major">
+									<span class="date">Case Study &middot; August 2026</span>
+									<h3>An MCP Server for Salesforce AgentExchange</h3>
+									<p>Turning a testing platform into a capability AI agents can call &mdash; and a new distribution channel.</p>
+								</header>
+								<div class="image main"><img src="blogs/images/pic02.jpg" alt="" /></div>
+
+								<p><strong>Problem.</strong> Our testing platform&rsquo;s capabilities were powerful but invisible to the AI agents customers are increasingly building around. Salesforce&rsquo;s AgentExchange marketplace was an open distribution surface we simply weren&rsquo;t on.</p>
+
+								<p><strong>What I built.</strong> I scoped an MCP server exposing a deliberately small v1 &mdash; four tools: <code>run_test</code>, <code>get_test_run</code>, <code>summarize_failures</code>, and <code>run_accessibility_audit</code> &mdash; using an async poll pattern to handle long-running test runs cleanly, packaged for AgentExchange. I wrote the engineering review that carried it from idea to a build the team could execute with confidence.</p>
+
+								<p><strong>How it works.</strong> An agent calls a scoped tool, receives a run handle, and polls for the result &mdash; a pattern that fits long test executions without blocking the caller. Keeping the surface to four focused tools makes the integration honest and reviewable.</p>
+
+								<p><strong>Impact.</strong> It reframed an internal capability as an agent-distribution channel, and the engineering review de-risked the build and aligned the team on scope before a line of code was committed.</p>
+
+								<p><strong>Stack:</strong> Model Context Protocol &middot; async poll pattern &middot; Salesforce AgentExchange &middot; platform test APIs.</p>
+
+								<ul class="actions">
+									<li><a href="blogs.html" class="button">Back to all</a></li>
+								</ul>
+							</section>
+
+					</div>
+				</div>
+
+		<!-- Scripts -->
+			<script src="blogs/assets/js/jquery.min.js"></script>
+			<script src="blogs/assets/js/jquery.scrollex.min.js"></script>
+			<script src="blogs/assets/js/jquery.scrolly.min.js"></script>
+			<script src="blogs/assets/js/browser.min.js"></script>
+			<script src="blogs/assets/js/breakpoints.min.js"></script>
+			<script src="blogs/assets/js/util.js"></script>
+			<script src="blogs/assets/js/main.js"></script>
+
+	</body>
+</html>

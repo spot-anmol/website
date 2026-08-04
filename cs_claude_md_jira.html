@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Anmol Gupta - Case Study : Automating Jira Discipline with CLAUDE.md</title>
+		<link rel="shortcut icon" href="images/favicon.png"/>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="blogs/assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="blogs/assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="blogs.html">Blogs &amp; Case Studies</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<section class="post">
+								<header class="major">
+									<span class="date">Case Study &middot; August 2026</span>
+									<h3>Automating Jira Discipline with a Shared CLAUDE.md</h3>
+									<p>How a dev team running on Claude Code made ticket hygiene automatic — not a chore.</p>
+								</header>
+								<div class="image main"><img src="blogs/images/pic01.jpg" alt="" /></div>
+
+								<p><strong>Problem.</strong> My development team runs entirely on Claude Code, but Jira discipline &mdash; linking work to the right hierarchy, keeping statuses honest, mapping tickets to product initiatives &mdash; was manual and inconsistent. It cost lead time and quietly turned me into a hygiene cop instead of a builder.</p>
+
+								<p><strong>What I built.</strong> A shared <code>CLAUDE.md</code> that encodes the team&rsquo;s ticketing rules as first-class instructions every engineer&rsquo;s agent inherits, wired into Jira through the Atlassian MCP connector, with an optional <code>PreToolUse</code> hook that gates actions so the hierarchy can&rsquo;t drift.</p>
+
+								<p><strong>How it works.</strong> The convention lives in one versioned file the whole team shares. The MCP gives each agent read/write access to Jira. The hook enforces the rules at the moment work happens &mdash; so tickets get created, linked and updated as a byproduct of coding, rather than reconstructed afterward.</p>
+
+								<p><strong>Impact.</strong> Ticket discipline became uniform and automatic across the team, the PM overhead of chasing hygiene largely disappeared, and the workflow is now a reusable system rather than tribal knowledge &mdash; it doesn&rsquo;t depend on any single person to hold it together.</p>
+
+								<p><strong>Stack:</strong> Claude Code &middot; Atlassian (Jira) MCP &middot; shared CLAUDE.md conventions &middot; PreToolUse hooks.</p>
+
+								<ul class="actions">
+									<li><a href="blogs.html" class="button">Back to all</a></li>
+								</ul>
+							</section>
+
+					</div>
+				</div>
+
+		<!-- Scripts -->
+			<script src="blogs/assets/js/jquery.min.js"></script>
+			<script src="blogs/assets/js/jquery.scrollex.min.js"></script>
+			<script src="blogs/assets/js/jquery.scrolly.min.js"></script>
+			<script src="blogs/assets/js/browser.min.js"></script>
+			<script src="blogs/assets/js/breakpoints.min.js"></script>
+			<script src="blogs/assets/js/util.js"></script>
+			<script src="blogs/assets/js/main.js"></script>
+
+	</body>
+</html>
