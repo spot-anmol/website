@@ -1,0 +1,208 @@
+/* Shared design: tokens, base type, header, footer, inner-page strip, lists, article body. */
+
+:root {
+  --pine: #173b45;
+  --ridge-near: #3f6f7b;
+  --ridge-mid: #82a9b3;
+  --ridge-far: #b4ced6;
+  --sky: #c9dfe8;
+  --mist: #eef4f3;
+  --page: #f3f7f8;
+  --rhodo: #b82e55; /* markers and main buttons only */
+  --rule: var(--ridge-far);
+  --head: "Anek Latin", "Avenir Next Condensed", "Segoe UI", system-ui, sans-serif;
+  --body: Mukta, "Segoe UI", system-ui, sans-serif;
+  --gutter: clamp(20px, 5vw, 72px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  color-scheme: light;
+  scroll-padding-top: 24px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--pine);
+  font: 400 1.125rem/1.65 var(--body);
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-family: var(--head);
+  font-weight: 600;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2.375rem, 1.8rem + 2.4vw, 3.5rem); font-stretch: 88%; line-height: 1.06; }
+h2 { font-size: clamp(1.75rem, 1.6rem + 0.7vw, 2.125rem); line-height: 1.15; }
+h3 { font-size: 1.4375rem; line-height: 1.25; }
+
+p { margin: 0; text-wrap: pretty; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* Takes the text colour, so it stays visible on both light and pine backgrounds. */
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+.wrap {
+  max-width: calc(1120px + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Zero-size target that keeps an old #link working. */
+.anchor { display: block; height: 0; }
+
+.skip {
+  position: absolute;
+  left: var(--gutter);
+  top: -100px;
+  z-index: 1;
+  padding: 10px 18px;
+  background: var(--pine);
+  color: #fff;
+}
+.skip:focus { top: 12px; outline-color: var(--pine); }
+
+/* Buttons */
+
+.btn, .btn-quiet {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid var(--rhodo);
+  border-radius: 30px;
+  background: var(--rhodo);
+  color: #fff;
+  font: 600 1.125rem/1.5 var(--body);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: #9c2346; border-color: #9c2346; }
+.btn:focus-visible { outline-color: var(--pine); }
+.btn-quiet { border-color: currentColor; background: none; color: var(--pine); }
+.btn-quiet:hover { background: var(--pine); border-color: var(--pine); color: #fff; }
+.btn-quiet:focus-visible { outline-color: var(--pine); }
+
+/* Header: the sky starts here and continues in .strip, or in the homepage hero. */
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 28px;
+  padding: 16px var(--gutter);
+  background: var(--sky);
+}
+/* Inner pages line the header up with .wrap; the homepage keeps it at the window edge with the hero. */
+body:has(.strip) .top { padding-inline: max(var(--gutter), (100% - 1120px) / 2); }
+.brand { padding-block: 6px; font: 600 1.375rem/1.3 var(--head); text-decoration: none; }
+.top nav { display: flex; flex-wrap: wrap; gap: 0 28px; }
+.top nav a { padding-block: 8px; font-weight: 500; text-decoration: none; }
+.top nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.top nav a[aria-current] { text-decoration: underline 3px var(--rhodo); text-underline-offset: 7px; }
+.menu {
+  display: none;
+  padding: 7px 18px;
+  border: 2px solid var(--pine);
+  border-radius: 30px;
+  background: none;
+  color: inherit;
+  font: 500 1.0625rem/1.5 var(--body);
+  cursor: pointer;
+}
+.menu[aria-expanded="true"] { background: var(--pine); color: #fff; }
+.menu:focus-visible { outline-color: var(--pine); }
+
+/* site.js reveals the button; until then, and without JavaScript, the links simply show. */
+@media (max-width: 720px) {
+  .menu:not([hidden]) { display: block; }
+  .menu:not([hidden]) + nav { flex-basis: 100%; flex-direction: column; padding-block: 8px; }
+  .menu:not([hidden]) + nav a { padding-block: 9px; border-top: 1px solid var(--ridge-mid); }
+  .menu[aria-expanded="false"]:not([hidden]) + nav { display: none; }
+}
+
+/* Inner pages: a shallow ridge under the header. The page itself is the nearest slope. */
+
+/* The overlap and the page-coloured base hide hairline seams at fractional zoom levels. */
+.strip {
+  margin-top: -1px;
+  height: clamp(96px, 12.5vw, 240px);
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 180' preserveAspectRatio='xMidYMax slice'><path fill='%23b4ced6' d='M0 118 70 96 150 112 290 62 370 92 455 70 560 108 690 58 765 84 880 30 960 68 1040 46 1150 92 1270 52 1350 82 1440 60V180H0Z'/><path fill='%23a3c0ca' d='M70 96 150 112 128 124 104 113 86 120 65 106ZM290 62 370 92 348 115 324 94 306 107 285 81ZM455 70 560 108 531 137 499 110 476 127 449 94ZM690 58 765 84 744 104 722 85 705 97 686 74ZM880 30 960 68 938 97 914 70 896 87 875 54ZM1040 46 1150 92 1119 127 1086 94 1062 115 1033 75ZM1270 52 1350 82 1328 105 1304 84 1286 97 1265 71Z'/><path fill='%23c9dde3' d='M70 96 32 108 46 114 55 107ZM290 62 213 90 242 102 259 88ZM455 70 408 82 426 88 436 81ZM690 58 619 86 646 98 661 84ZM880 30 817 60 841 73 855 58ZM1040 46 996 58 1013 64 1022 57ZM1270 52 1204 74 1229 84 1244 73Z'/><path fill='%2382a9b3' d='M0 128 110 138 225 104 330 134 480 112 600 140 770 94 870 124 985 86 1090 126 1215 100 1330 130 1440 108V180H0Z'/><path fill='%2364909c' d='M225 104 330 134 301 157 269 136 246 149 219 123ZM480 112 600 140 566 161 530 141 504 154 473 129ZM770 94 870 124 842 147 812 126 790 139 764 113ZM985 86 1090 126 1061 156 1029 128 1006 146 979 111ZM1215 100 1330 130 1298 153 1263 132 1238 145 1208 119Z'/><path fill='%239bbdc5' d='M225 104 162 123 186 131 200 122ZM480 112 398 124 429 130 447 123ZM770 94 677 119 712 131 733 118ZM985 86 922 107 946 116 960 106ZM1215 100 1146 114 1173 121 1188 114Z'/><path fill='%233f6f7b' d='M0 158 160 140 320 160 520 144 700 164 900 136 1080 160 1260 140 1440 156V180H0Z'/><path fill='%232f5b67' d='M160 140 320 160 275 175 227 161 192 170 150 152ZM520 144 700 164 650 179 596 165 556 174 509 156ZM900 136 1080 160 1030 178 976 161 936 172 889 151ZM1260 140 1440 156 1390 168 1336 157 1296 164 1249 150Z'/><path fill='%23548490' d='M160 140 72 150 106 154 125 149ZM520 144 410 153 452 157 476 152ZM900 136 790 151 832 158 856 151ZM1260 140 1161 151 1199 156 1220 150Z'/><path fill='%23f3f7f8' d='M0 172 210 163 430 175 660 165 860 176 1090 163 1290 174 1440 165V180H0Z'/></svg>") center bottom / cover no-repeat, linear-gradient(var(--sky), var(--mist) 90%, var(--page) 90%);
+}
+
+.page-head { padding-block: clamp(28px, 4vw, 52px) clamp(8px, 1.5vw, 20px); }
+.page-head p { margin-top: 14px; max-width: 56ch; font-size: 1.25rem; line-height: 1.5; }
+
+/* A titled block on an inner page. */
+.listing { padding-top: clamp(32px, 4vw, 52px); }
+
+/* Entries: ruled rows of h3, p and an optional time. */
+
+.entries { margin: 18px 0 0; padding: 0; border-bottom: 1px solid var(--rule); list-style: none; }
+.entries li { padding-block: 18px; border-top: 1px solid var(--rule); }
+.entries h2 { font-size: 1.4375rem; line-height: 1.25; } /* an entry title directly under the h1 */
+.entries a { text-decoration: none; }
+.entries a:hover { text-decoration: underline; }
+.entries p { margin-top: 4px; max-width: 60ch; line-height: 1.55; }
+.entries time { display: block; margin-top: 4px; color: var(--ridge-near); font-size: 1rem; }
+
+@media (min-width: 900px) {
+  .entries li { display: grid; grid-template-columns: 6fr 6fr 9.5rem; gap: 0 40px; align-items: baseline; }
+  .entries p, .entries time { margin-top: 0; }
+  .entries time { text-align: right; }
+}
+
+/* Certificates: picture, course name, subtitle. */
+
+.certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 36px 32px; margin: 18px 0 0; padding: 0; list-style: none; }
+.certs a { display: block; text-decoration: none; }
+.certs a:hover h3 { text-decoration: underline; }
+.certs img { width: 100%; margin-bottom: 12px; border: 1px solid var(--rule); background: #fff; }
+.certs p { margin-top: 4px; line-height: 1.5; }
+
+/* Article body: posts and case studies. */
+
+.prose { max-width: 68ch; }
+.prose > * + * { margin-top: 1.1em; }
+.prose > * + h2 { margin-top: 1.7em; }
+.prose > * + h3 { margin-top: 1.5em; }
+.prose :is(h2, h3) + * { margin-top: 0.5em; }
+.prose :is(ul, ol) { margin-bottom: 0; padding-left: 1.4em; }
+.prose li + li { margin-top: 0.45em; }
+.prose li::marker { color: var(--ridge-near); }
+.prose figure { margin-inline: 0; }
+.prose iframe { display: block; width: 100%; height: min(78vh, 640px); border: 1px solid var(--rule); }
+.prose code { padding: 0.1em 0.3em; background: #e0ebee; font: 0.875em/1.5 ui-monospace, Menlo, Consolas, monospace; }
+.prose .hero img { width: 100%; max-height: 420px; object-fit: cover; }
+.prose .tags { color: var(--ridge-near); }
+
+/* Article pages: the date under the title, the way back under the text. */
+.article h1 { max-width: 24ch; }
+.page-head .dateline { margin-top: 10px; color: var(--ridge-near); font-size: 1rem; }
+.article .prose { margin-top: 28px; }
+.back { margin-top: 48px; }
+
+/* Footer */
+
+.end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 28px;
+  margin-top: clamp(56px, 8vw, 104px);
+  padding: 32px max(var(--gutter), (100% - 1120px) / 2);
+  background: var(--pine);
+  color: #e8f1f2;
+}
+.end p { font: 600 1.25rem/1.3 var(--head); }
+.end nav { display: flex; flex-wrap: wrap; gap: 0 28px; }
+.end a { padding-block: 8px; }
