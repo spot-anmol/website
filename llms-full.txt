@@ -399,24 +399,40 @@ Case Study · December 2026
 
 How I turned everyday product management into a set of AI skills that do the work, then check it.
 
-Problem. A lot of product work is careful repetition: scoping requests, chasing dates, confirming that “done” means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.
+Product managers decide what a software team builds, but much of the week goes on chasing dates, updates and numbers. I built a set of AI skills to take on that routine. Each is a written process that an AI agent follows, checking its work against the facts. I use them in my own job, and a person decides what gets sent.
 
-What I built. An AI PM harness: one working setup where each recurring process is written down as a skill that an AI agent can run. Each skill sets out its inputs, steps, checks and limits. They share the same trackers, so one skill can hand over to the next.
+### The problem
 
-What it covers.
+A lot of product work is careful repetition: scoping requests, chasing dates, confirming that “done” means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.
 
-- Scoping: turns a request and its discussion into a clear scope, with acceptance criteria, adoption metrics, a rollout plan, a RICE score and open questions.
+### What I built
+
+An AI PM harness: one working setup where each recurring process is written down as a skill that an AI agent can run. Each skill sets out its inputs, steps, checks and limits. They share the same trackers, so one skill can hand over to the next.
+
+### What it covers
+
+- Scoping: turns a request and its discussion into a clear scope, with a definition of done, measures of use, a rollout plan, a priority score (RICE) and open questions.
 - Delivery checks: reviews an initiative’s status, owner, dates and linked work, then says whether it is on track, at risk or stuck.
 - Portfolio tracking: repeats that review across all open initiatives, person by person, in priority order.
 - Follow-ups: reads the threads, updates the tracker and drafts a short nudge to whoever owes the next step.
 - Release closure: makes sure finished work has documentation before it is announced.
-- PLG funnels: checks product funnels in Amplitude automatically across product lines, so a drop between steps shows up without anyone opening a dashboard. The clean-up of the tracking data is followed in the same way, because a funnel is only as good as its events.
+- PLG funnels: PLG, or product-led growth, means people find and adopt a product by using it. A funnel counts how many reach each step. The skill checks these in Amplitude, an analytics tool, across product lines, so a drop between steps shows up without anyone opening a dashboard. The clean-up of the tracking data is followed in the same way, because a funnel is only as good as its events.
 
-How it stays honest. The AI checks its work against the source. It compares the ticket with the delivery work and the conversation, and shows evidence for each verdict. Unclear points become open questions, not guesses. Messages are always drafts, and a person decides what gets sent.
+### A quick example
 
-Impact. Routine product operations now run as repeatable processes that can be inspected and improved. Every initiative gets the same checks, gaps show up earlier, and more of my time goes to deciding what to build. A new process becomes a new skill, not a new habit to remember.
+Imagine a ticket that says a feature is done. The skill opens the linked work and finds one part still open, then reads the team’s chat and sees a new date. It reports the mismatch with its evidence, and drafts a short message to the owner. I read the draft and decide whether to send it.
 
-Stack: Claude · custom skills · Jira, Slack and Amplitude through MCP connectors · HTML trackers and reports.
+### How it stays honest
+
+The AI checks its work against the source. It compares the ticket with the delivery work and the conversation, and shows evidence for each verdict. Unclear points become open questions, not guesses. Messages are always drafts, and a person decides what gets sent.
+
+### Impact
+
+Routine product operations now run as repeatable processes that can be inspected and improved. Every initiative gets the same checks, gaps show up earlier, and more of my time goes to deciding what to build. A new process becomes a new skill, not a new habit to remember.
+
+### Built with
+
+Claude · custom skills · Jira, Slack and Amplitude through MCP connectors, which let an AI agent use other tools · HTML trackers and reports.
 
 ---
 
@@ -426,13 +442,36 @@ Source: https://spot-anmol.github.io/website/selected-work/kaneai.html
 
 An AI agent that plans, writes and runs software tests from plain language.
 
-Problem. Automated tests usually mean scripts. Someone has to write them, and they tend to break when a screen changes.
+Before a company releases a website or app, someone has to check that it still works. KaneAI is an AI agent: software that takes an instruction and carries it out. Software teams describe a check in everyday words, and KaneAI runs it, with no code to write. I lead product for KaneAI’s largest enterprise deal.
 
-What it does. You describe a test the way you would explain it to a colleague. KaneAI turns that into a plan, writes the steps and runs them on web and mobile apps. When the interface changes, it updates the affected steps and shows what is different.
+### The problem
 
-Who stays in control. People do. You review the plan before it runs, and you can pause a run, correct a step and hand control back.
+Any change to a website or app can break something that worked yesterday. Teams guard against this with tests, which are small checks such as “can a customer still log in?”
 
-My role. I lead product for KaneAI’s largest enterprise deal. I am VP of Product Management at TestMu AI, formerly LambdaTest.
+Repeating those checks by hand is slow. Automating them has usually meant writing code, and that code can fail just because a button moved.
+
+### How it works
+
+- Describe. Type the steps, hand over a document that says what the app should do, or click through the app once while KaneAI records.
+- Review. KaneAI drafts a test plan. You change it or approve it before anything runs.
+- Run. KaneAI carries out the steps in a real browser or on a phone.
+- Keep. The test is saved to use again. KaneAI can also write the code for it.
+
+### A quick example
+
+Imagine an online camping shop. A tester types: “Find a tent, add it to the basket and check the total.” KaneAI opens the shop, searches for a tent, presses Add and reads the total. If the total is wrong, the team can find out before a customer does.
+
+### When the screen changes
+
+Suppose the Add button is later moved. KaneAI goes back to the original instruction and looks for the button again. It updates the steps that are affected and shows what is different, so a person can review the change.
+
+### Who stays in control
+
+People do. You can pause a run, correct a step and hand control back. You can also decide what a failed step means: stop the test, carry on or skip it.
+
+### My role
+
+I lead product for KaneAI’s largest enterprise deal. I am VP of Product Management at TestMu AI, which was called LambdaTest until January 2026.
 
 [View website](https://www.testmuai.com/kane-ai/)
 
@@ -444,13 +483,39 @@ Source: https://spot-anmol.github.io/website/selected-work/testmu-embody.html
 
 Browser infrastructure for AI agents and agentic flows.
 
-Problem. An AI agent can decide what to do on a website, but it still needs a browser to do it in. Running that browser on your own computer or servers puts the agent close to things it should not touch.
+AI agents are programs that carry out tasks, such as checking a website. They need somewhere to work that is not your own computer. TestMu Embody lends a developer’s agent a web browser, a phone or a computer, then wipes it clean. It is part of the product line I work on at TestMu AI.
 
-What it does. Embody gives an agent a Chrome browser in the cloud when it needs one. The agent connects with tools such as Playwright and works through the flow there: opening pages, filling in forms, checking a new release.
+### The problem
 
-Beyond the browser. Some tasks need a whole device. Through the same service, an agent can use a real phone, a Mac or a Linux machine, then release it. Each session is wiped after use.
+An AI agent can decide what to do on a website, but it still needs a browser to do it in. If that browser runs on your own machine, the agent is working close to your files, accounts and servers.
 
-My role. Embody is part of the TestMu AI product line I work on as VP of Product Management.
+The usual answer is a sandbox: a separate computer where the agent can work without touching your systems. Most sandboxes are Linux machines made for running code. That does not help when the task needs a Mac or a real phone.
+
+### What an agent can borrow
+
+- A browser: Chrome in the cloud, for work that stays on the web.
+- A computer: a Mac or a Linux desktop.
+- A phone: a real iPhone or Android phone, or a software copy of one.
+
+### How it works
+
+- The agent asks for the machine that the task needs.
+- It looks at the screen, then taps, types or runs commands.
+- It gives the machine back, and the machine is wiped before anyone else uses it.
+
+For web tasks, the agent can skip the machine and connect straight to a cloud browser, using common browser control tools such as Playwright.
+
+### A quick example
+
+Imagine a small online shop with a new version of its site, not yet public. The developer asks an agent to try it. The agent opens the site in a cloud browser, searches for a product, adds it to the basket and takes a screenshot at each step. It reports anything that broke, and the developer fixes it before customers see it.
+
+### What it is not
+
+Embody is not an AI model and does not do the thinking. It works with the agent a team already has, and gives it a place to act.
+
+### My role
+
+Embody is part of the TestMu AI product line I work on as VP of Product Management.
 
 [View website](https://www.testmuai.com/embody/)
 
@@ -462,13 +527,38 @@ Source: https://spot-anmol.github.io/website/selected-work/hyperexecute.html
 
 A test orchestration platform that runs large test suites in parallel.
 
-Problem. Tests that run one after another keep a team waiting. Splitting them across machines by hand means looking after both the machines and the split.
+Software teams use automated tests to check that a change has not broken anything. Run one by one, hundreds of tests keep a team waiting. HyperExecute runs them side by side on many cloud computers. It is behind the largest enterprise deal, worth multiple millions, at LambdaTest (now TestMu AI), where I work.
 
-What it does. HyperExecute takes the automated tests a team already has and spreads them across many cloud machines. As a machine becomes free, it picks up the next test. The test and its browser run on the same machine, so commands do not have to cross a network.
+### The problem
 
-When tests fail. It reads the logs to suggest the root cause, and points out tests that pass and fail without a clear reason.
+A full set of tests is called a test suite. As a product grows, its suite grows too, and developers wait longer to learn whether their change is safe.
 
-Impact. HyperExecute is the platform behind LambdaTest’s largest enterprise deal, worth multiple millions. LambdaTest is now TestMu AI, where I am VP of Product Management.
+A team can split the suite across its own machines, but then it has to look after both the machines and the split.
+
+### How it works
+
+- The team describes the run in one settings file. The tests it already has stay as they are.
+- HyperExecute starts fresh cloud machines and shares the tests between them.
+- When a machine is free, it picks up the next test.
+- Logs and reports are collected in one place, and the machines are wiped.
+
+Deciding what runs where, in what order and what to retry is called test orchestration.
+
+### A quick example
+
+Think of a supermarket with one till open and sixty people in the queue. Open six tills, send each person to the next free one, and the queue clears much sooner. HyperExecute does this with tests.
+
+### Why the set-up matters
+
+In a traditional test grid, the test runs on one machine and the browser on another, so every command crosses a network. HyperExecute keeps both on the same machine, which removes that wait.
+
+### When tests fail
+
+A failed test does not always mean a broken product. The test itself or the machine may be at fault. HyperExecute reads the logs and suggests the cause. It also points out flaky tests, which pass one time and fail the next. The team can then rerun only the tests that failed.
+
+### Impact and my role
+
+HyperExecute is the platform behind LambdaTest’s largest enterprise deal, worth multiple millions. LambdaTest became TestMu AI in January 2026, and I am its VP of Product Management.
 
 [View website](https://www.testmuai.com/hyperexecute/)
 
@@ -480,13 +570,38 @@ Source: https://spot-anmol.github.io/website/selected-work/timble-glance.html
 
 Bank KYC checks, cut from 12 minutes to under 30 seconds.
 
-Problem. Before a bank accepts a customer, it has to check who they are. Each of these KYC checks took about 12 minutes.
+Before a bank accepts a customer, it has to check who they are. This is known as KYC, short for Know Your Customer. Timble Glance let banks run those checks in one go, which cut the time from 12 minutes to under 30 seconds. My team built it while I was Co‑Founder and CTO of Timble.
 
-What it does. Timble Glance brings 16+ services together, so the separate checks run as one. It reads documents with OCR and uses data analytics to automate the customer’s risk assessment.
+### The problem
 
-My role. I was Co-Founder and CTO of Timble Technologies, a bootstrapped company. I built its engineering and product systems from the ground up and grew the team from 5 to 40.
+KYC means confirming that customers are who they say they are, and judging the risk of taking them on. It is part of how banks guard against crimes such as money laundering.
 
-Impact. Verification went from 12 minutes to under 30 seconds. The platform processed 600K+ customer applications within 5 months of launch.
+The details come from different places: a tax card (PAN), a driving licence, bank statements. For the banks, the whole process took about 12 minutes per customer.
+
+### How it works
+
+- Read. The customer’s documents are read with OCR, which turns a picture of a page into text a computer can use.
+- Check. More than 16 services are combined, so separate checks run as one.
+- Assess. Data analytics turns the results into a risk assessment for the customer, a step that was automated too.
+
+### A quick example
+
+Imagine Asha, who is applying to a bank. She hands in her PAN card, driving licence and bank statements. Without Glance, someone goes through each one in turn. With Glance, the documents go in together and one combined result comes back while she is still at the desk.
+
+### What makes it hard
+
+Speed is only useful if the answer can be trusted. Documents come in different layouts, and photos of them are not always clear. The separate checks also have to come together in one answer that a bank can act on.
+
+### Results
+
+- Verification went from 12 minutes to under 30 seconds.
+- The platform processed 600K+ customer applications within 5 months of launch.
+
+### My role
+
+I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. We were bootstrapped, which means we grew without outside investors. I built the engineering and product systems from the ground up and grew the team from 5 to 40.
+
+Timble has carried on since I left, so its website describes a newer and wider set of products.
 
 [View website](https://timble.ai)
 
@@ -498,13 +613,37 @@ Source: https://spot-anmol.github.io/website/selected-work/timble-paperless-atte
 
 Attendance for institutions, without the paper register.
 
-Problem. Attendance is a small job that has to be done every day. On paper, it takes time to record and more time to keep in order.
+Timble Paperless Attendance replaced the paper register with a phone app. Students marked themselves present in class, and the app took a selfie to help confirm who they were. The aim was to leave more time for teaching. It reached 4K+ daily active users. I was Co-Founder and CTO of Timble, the company behind it.
 
-What it does. Timble Paperless Attendance moved that register into software for institutions. We later extended it with e‑training for Ford India dealerships, so attendance and learning sat in one product.
+### The problem
 
-My role. I was Co-Founder and CTO of Timble Technologies. I built its engineering and product systems from the ground up, and led this product as it scaled.
+Taking attendance is a small job that comes round in every class. On paper, a teacher calls out names or passes a sheet along the rows, and someone has to keep the records in order afterwards. A sheet also makes it easy to sign for a friend who is not there.
 
-Impact. It reached 4K+ daily active users and improved operational efficiency by 80%+.
+### How it works
+
+- The student opens the app during the class and marks attendance.
+- The app takes a selfie at that moment. Face recognition, with fingerprints as a further check, helps to confirm who it is.
+- The phone’s location is compared with where the class should be.
+- Records go through final checks and are uploaded every evening.
+
+Students could also see their timetable for the day in the same app.
+
+### A quick example
+
+Imagine a 9 o’clock lecture with sixty students. Instead of a roll call, each student takes out a phone and marks themselves present. If someone tries it from home, the location does not match and the attendance is not marked.
+
+### From classrooms to car dealerships
+
+We later extended the product for Ford India dealerships. Staff marked their attendance and did their e‑training in the same process, so attendance and learning sat in one product.
+
+### Results
+
+- 4K+ daily active users.
+- 80%+ better operational efficiency.
+
+### My role
+
+I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. I built its engineering and product systems from the ground up, and led this product as it scaled.
 
 [View website](https://timble.co.in)
 
@@ -516,13 +655,36 @@ Source: https://spot-anmol.github.io/website/selected-work/face-liveness-sdks.ht
 
 Telling a live person from a photo during Aadhaar KYC.
 
-Problem. A face check is only useful if there is a real person in front of the camera. Without a liveness check, someone could hold up a photo of another person and pass as them.
+Phone companies in India have used Aadhaar, a 12-digit identity number, to check who is buying a SIM card. A face check helps, but a printed photo could fool it. I designed the architecture of software that tells a live person from a photo, for telecom operators with a combined user base of 12M.
 
-What I built. I designed the architecture of the SDKs that tell the two apart during Aadhaar KYC. An SDK is a ready-made component, so the same check can be built into other apps.
+### What the words mean
 
-Platforms. The SDKs started on Android. I then led their move to iOS, Windows and Linux.
+- Liveness: checking that a real person is in front of the camera.
+- SDK: a software development kit, a ready-made part that developers build into their own apps.
+- UIDAI: the authority that issues Aadhaar numbers to residents of India.
+- KYC: Know Your Customer, the identity check a company makes before it accepts someone.
 
-Impact. They supported fraud-proof KYC for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.
+### The problem
+
+Aadhaar face authentication compares the face at the camera with the photo stored for that Aadhaar number. That answers one question: is this the same face? It leaves another: is the person really here?
+
+This mattered for SIM cards. In 2018 a SIM seller in India was arrested for activating thousands of cards with forged Aadhaar details. That year UIDAI announced that operators using Aadhaar to issue SIM cards must also match a live photo of the buyer.
+
+### A quick example
+
+Imagine Ravi, who wants a SIM card in someone else’s name. He holds a printed photo of that person up to the camera. The face matches, because it is the right face. A liveness check notices that it is only a picture, and the request stops there.
+
+### What makes it hard
+
+To a camera, a good photo looks a lot like a face. Published research describes several clues that can separate them: a photo is flat, its surface has a different texture, and it does not blink. These are general methods, not a description of how our SDKs worked.
+
+### What I did
+
+I designed the architecture of the SDKs, which means how the parts fit together. They started on Android. I then led their move to iOS, Windows and Linux, so the same check could be used on more kinds of device.
+
+### Results and my role
+
+The SDKs supported fraud-proof KYC for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.
 
 ---
 

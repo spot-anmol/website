@@ -13,10 +13,10 @@
 
 - [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html): A set of AI skills that automates and checks product management work: scoping, delivery checks, follow-ups, release closure and PLG funnel checks in Amplitude.
 - [KaneAI](https://spot-anmol.github.io/website/selected-work/kaneai.html): KaneAI is an AI agent that plans, writes and runs software tests from plain language. Anmol Gupta leads product for its largest enterprise deal.
-- [TestMu Embody](https://spot-anmol.github.io/website/selected-work/testmu-embody.html): TestMu Embody gives AI agents a cloud browser on demand, plus real phones, Macs and Linux machines. Part of the TestMu AI product line Anmol Gupta works on.
-- [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html): HyperExecute is a test orchestration platform that splits a large test suite across many machines. It is behind LambdaTest’s largest enterprise deal.
+- [TestMu Embody](https://spot-anmol.github.io/website/selected-work/testmu-embody.html): TestMu Embody lends AI agents a cloud browser, a real phone, a Mac or a Linux machine, then wipes it. Part of the TestMu AI product line Anmol Gupta works on.
+- [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html): HyperExecute shares a large set of software tests across many cloud machines so they run side by side. It is behind LambdaTest’s largest enterprise deal.
 - [Timble Glance](https://spot-anmol.github.io/website/selected-work/timble-glance.html): Timble Glance cut bank KYC checks from 12 minutes to under 30 seconds and processed 600K+ applications in 5 months. Built at Timble by Anmol Gupta’s team.
-- [Timble Paperless Attendance](https://spot-anmol.github.io/website/selected-work/timble-paperless-attendance.html): An attendance system for institutions that replaced the paper register, with 4K+ daily active users. Built at Timble, where Anmol Gupta was Co-Founder and CTO.
+- [Timble Paperless Attendance](https://spot-anmol.github.io/website/selected-work/timble-paperless-attendance.html): A phone app that replaced the paper register for colleges and workplaces, with 4K+ daily active users. Built at Timble, where Anmol Gupta was Co-Founder and CTO.
 - [Face Liveness SDKs for UIDAI Aadhaar](https://spot-anmol.github.io/website/selected-work/face-liveness-sdks.html): Face liveness SDKs that tell a live person from a photo during Aadhaar KYC, for telecom operators with a combined user base of 12M. Designed by Anmol Gupta.
 
 ## Writing

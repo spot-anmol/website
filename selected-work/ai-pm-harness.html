@@ -117,20 +117,28 @@
         <path fill="none" stroke="#548490" stroke-width="6" d="M313 49 307 61 300 65"/>
       </svg>
       <div class="prose">
-        <p><strong>Problem.</strong> A lot of product work is careful repetition: scoping requests, chasing dates, confirming that &ldquo;done&rdquo; means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.</p>
-        <p><strong>What I built.</strong> An AI PM harness: one working setup where each recurring process is written down as a skill that an AI agent can run. Each skill sets out its inputs, steps, checks and limits. They share the same trackers, so one skill can hand over to the next.</p>
-        <p><strong>What it covers.</strong></p>
+        <p class="summary">Product managers decide what a software team builds, but much of the week goes on chasing dates, updates and numbers. I built a set of AI skills to take on that routine. Each is a written process that an AI agent follows, checking its work against the facts. I use them in my own job, and a person decides what gets sent.</p>
+        <h2>The problem</h2>
+        <p>A lot of product work is careful repetition: scoping requests, chasing dates, confirming that &ldquo;done&rdquo; means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.</p>
+        <h2>What I built</h2>
+        <p>An AI PM harness: one working setup where each recurring process is written down as a skill that an AI agent can run. Each skill sets out its inputs, steps, checks and limits. They share the same trackers, so one skill can hand over to the next.</p>
+        <h2>What it covers</h2>
         <ul>
-          <li><strong>Scoping:</strong> turns a request and its discussion into a clear scope, with acceptance criteria, adoption metrics, a rollout plan, a RICE score and open questions.</li>
+          <li><strong>Scoping:</strong> turns a request and its discussion into a clear scope, with a definition of done, measures of use, a rollout plan, a priority score (RICE) and open questions.</li>
           <li><strong>Delivery checks:</strong> reviews an initiative&rsquo;s status, owner, dates and linked work, then says whether it is on track, at risk or stuck.</li>
           <li><strong>Portfolio tracking:</strong> repeats that review across all open initiatives, person by person, in priority order.</li>
           <li><strong>Follow-ups:</strong> reads the threads, updates the tracker and drafts a short nudge to whoever owes the next step.</li>
           <li><strong>Release closure:</strong> makes sure finished work has documentation before it is announced.</li>
-          <li><strong>PLG funnels:</strong> checks product funnels in Amplitude automatically across product lines, so a drop between steps shows up without anyone opening a dashboard. The clean-up of the tracking data is followed in the same way, because a funnel is only as good as its events.</li>
+          <li><strong>PLG funnels:</strong> PLG, or product-led growth, means people find and adopt a product by using it. A funnel counts how many reach each step. The skill checks these in Amplitude, an analytics tool, across product lines, so a drop between steps shows up without anyone opening a dashboard. The clean-up of the tracking data is followed in the same way, because a funnel is only as good as its events.</li>
         </ul>
-        <p><strong>How it stays honest.</strong> The AI checks its work against the source. It compares the ticket with the delivery work and the conversation, and shows evidence for each verdict. Unclear points become open questions, not guesses. Messages are always drafts, and a person decides what gets sent.</p>
-        <p><strong>Impact.</strong> Routine product operations now run as repeatable processes that can be inspected and improved. Every initiative gets the same checks, gaps show up earlier, and more of my time goes to deciding what to build. A new process becomes a new skill, not a new habit to remember.</p>
-        <p><strong>Stack:</strong> Claude &middot; custom skills &middot; Jira, Slack and Amplitude through MCP connectors &middot; HTML trackers and reports.</p>
+        <h2>A quick example</h2>
+        <p>Imagine a ticket that says a feature is done. The skill opens the linked work and finds one part still open, then reads the team’s chat and sees a new date. It reports the mismatch with its evidence, and drafts a short message to the owner. I read the draft and decide whether to send it.</p>
+        <h2>How it stays honest</h2>
+        <p>The AI checks its work against the source. It compares the ticket with the delivery work and the conversation, and shows evidence for each verdict. Unclear points become open questions, not guesses. Messages are always drafts, and a person decides what gets sent.</p>
+        <h2>Impact</h2>
+        <p>Routine product operations now run as repeatable processes that can be inspected and improved. Every initiative gets the same checks, gaps show up earlier, and more of my time goes to deciding what to build. A new process becomes a new skill, not a new habit to remember.</p>
+        <h2>Built with</h2>
+        <p>Claude &middot; custom skills &middot; Jira, Slack and Amplitude through MCP connectors, which let an AI agent use other tools &middot; HTML trackers and reports.</p>
       </div>
     </div>
     <p class="back"><a class="btn-quiet" href="../index.html#work">Back to selected work</a></p>

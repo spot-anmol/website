@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HyperExecute: selected work by Anmol Gupta</title>
-<meta name="description" content="HyperExecute is a test orchestration platform that splits a large test suite across many machines. It is behind LambdaTest’s largest enterprise deal.">
+<meta name="description" content="HyperExecute shares a large set of software tests across many cloud machines so they run side by side. It is behind LambdaTest’s largest enterprise deal.">
 <link rel="canonical" href="https://spot-anmol.github.io/website/selected-work/hyperexecute.html">
 <meta property="og:title" content="HyperExecute: selected work by Anmol Gupta">
-<meta property="og:description" content="HyperExecute is a test orchestration platform that splits a large test suite across many machines. It is behind LambdaTest’s largest enterprise deal.">
+<meta property="og:description" content="HyperExecute shares a large set of software tests across many cloud machines so they run side by side. It is behind LambdaTest’s largest enterprise deal.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://spot-anmol.github.io/website/selected-work/hyperexecute.html">
 <meta property="og:image" content="https://spot-anmol.github.io/website/assets/images/share.png">
@@ -145,10 +145,26 @@
         <text class="b w" x="240" y="386" text-anchor="middle">All lanes finish together</text>
       </svg>
       <div class="prose">
-        <p><strong>Problem.</strong> Tests that run one after another keep a team waiting. Splitting them across machines by hand means looking after both the machines and the split.</p>
-        <p><strong>What it does.</strong> HyperExecute takes the automated tests a team already has and spreads them across many cloud machines. As a machine becomes free, it picks up the next test. The test and its browser run on the same machine, so commands do not have to cross a network.</p>
-        <p><strong>When tests fail.</strong> It reads the logs to suggest the root cause, and points out tests that pass and fail without a clear reason.</p>
-        <p><strong>Impact.</strong> HyperExecute is the platform behind LambdaTest’s largest enterprise deal, worth multiple millions. LambdaTest is now TestMu AI, where I am VP of Product Management.</p>
+        <p class="summary">Software teams use automated tests to check that a change has not broken anything. Run one by one, hundreds of tests keep a team waiting. HyperExecute runs them side by side on many cloud computers. It is behind the largest enterprise deal, worth multiple millions, at LambdaTest (now TestMu AI), where I work.</p>
+        <h2>The problem</h2>
+        <p>A full set of tests is called a test suite. As a product grows, its suite grows too, and developers wait longer to learn whether their change is safe.</p>
+        <p>A team can split the suite across its own machines, but then it has to look after both the machines and the split.</p>
+        <h2>How it works</h2>
+        <ol>
+          <li>The team describes the run in one settings file. The tests it already has stay as they are.</li>
+          <li>HyperExecute starts fresh cloud machines and shares the tests between them.</li>
+          <li>When a machine is free, it picks up the next test.</li>
+          <li>Logs and reports are collected in one place, and the machines are wiped.</li>
+        </ol>
+        <p>Deciding what runs where, in what order and what to retry is called test orchestration.</p>
+        <h2>A quick example</h2>
+        <p>Think of a supermarket with one till open and sixty people in the queue. Open six tills, send each person to the next free one, and the queue clears much sooner. HyperExecute does this with tests.</p>
+        <h2>Why the set-up matters</h2>
+        <p>In a traditional test grid, the test runs on one machine and the browser on another, so every command crosses a network. HyperExecute keeps both on the same machine, which removes that wait.</p>
+        <h2>When tests fail</h2>
+        <p>A failed test does not always mean a broken product. The test itself or the machine may be at fault. HyperExecute reads the logs and suggests the cause. It also points out flaky tests, which pass one time and fail the next. The team can then rerun only the tests that failed.</p>
+        <h2>Impact and my role</h2>
+        <p>HyperExecute is the platform behind LambdaTest’s largest enterprise deal, worth multiple millions. LambdaTest became TestMu AI in January 2026, and I am its VP of Product Management.</p>
       </div>
       <p class="visit"><a class="btn" href="https://www.testmuai.com/hyperexecute/" aria-label="View website for HyperExecute">View website</a></p>
     </div>

@@ -111,10 +111,25 @@
         <path stroke="#fff" stroke-width="4.5" d="M312 340 326 354M326 340 312 354"/>
       </svg>
       <div class="prose">
-        <p><strong>Problem.</strong> A face check is only useful if there is a real person in front of the camera. Without a liveness check, someone could hold up a photo of another person and pass as them.</p>
-        <p><strong>What I built.</strong> I designed the architecture of the SDKs that tell the two apart during Aadhaar KYC. An SDK is a ready-made component, so the same check can be built into other apps.</p>
-        <p><strong>Platforms.</strong> The SDKs started on Android. I then led their move to iOS, Windows and Linux.</p>
-        <p><strong>Impact.</strong> They supported fraud-proof KYC for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.</p>
+        <p class="summary">Phone companies in India have used Aadhaar, a 12-digit identity number, to check who is buying a SIM card. A face check helps, but a printed photo could fool it. I designed the architecture of software that tells a live person from a photo, for telecom operators with a combined user base of 12M.</p>
+        <h2>What the words mean</h2>
+        <ul>
+          <li><strong>Liveness:</strong> checking that a real person is in front of the camera.</li>
+          <li><strong>SDK:</strong> a software development kit, a ready-made part that developers build into their own apps.</li>
+          <li><strong>UIDAI:</strong> the authority that issues Aadhaar numbers to residents of India.</li>
+          <li><strong>KYC:</strong> Know Your Customer, the identity check a company makes before it accepts someone.</li>
+        </ul>
+        <h2>The problem</h2>
+        <p>Aadhaar face authentication compares the face at the camera with the photo stored for that Aadhaar number. That answers one question: is this the same face? It leaves another: is the person really here?</p>
+        <p>This mattered for SIM cards. In 2018 a SIM seller in India was arrested for activating thousands of cards with forged Aadhaar details. That year UIDAI announced that operators using Aadhaar to issue SIM cards must also match a live photo of the buyer.</p>
+        <h2>A quick example</h2>
+        <p>Imagine Ravi, who wants a SIM card in someone else’s name. He holds a printed photo of that person up to the camera. The face matches, because it is the right face. A liveness check notices that it is only a picture, and the request stops there.</p>
+        <h2>What makes it hard</h2>
+        <p>To a camera, a good photo looks a lot like a face. Published research describes several clues that can separate them: a photo is flat, its surface has a different texture, and it does not blink. These are general methods, not a description of how our SDKs worked.</p>
+        <h2>What I did</h2>
+        <p>I designed the architecture of the SDKs, which means how the parts fit together. They started on Android. I then led their move to iOS, Windows and Linux, so the same check could be used on more kinds of device.</p>
+        <h2>Results and my role</h2>
+        <p>The SDKs supported fraud-proof KYC for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.</p>
       </div>
     </div>
     <p class="back"><a class="btn-quiet" href="../index.html#work">Back to selected work</a></p>
