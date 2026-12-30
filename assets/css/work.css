@@ -1,0 +1,30 @@
+/* Selected work pages: text on the left, picture and website button on the right. */
+
+.work-page .cols { display: grid; gap: 28px; margin-top: 28px; }
+.work-page .prose { margin-top: 0; }
+
+/* Pictures share a 480 x 400 canvas. Labels are at least 20 units, so about 13px on a 360px phone. */
+.art { display: block; width: 100%; max-width: 600px; height: auto; background: linear-gradient(var(--sky), var(--mist) 60%); overflow: hidden; }
+.art text { fill: var(--pine); font: 500 20px var(--body); }
+.art .b { font-weight: 600; }
+.art .w { fill: #fff; }
+.art .big { font-size: 24px; font-weight: 600; }
+
+@media (min-width: 768px) {
+  .work-page .cols {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-rows: auto 1fr;
+    gap: 24px clamp(36px, 5vw, 72px);
+    align-items: start;
+  }
+  .work-page .prose { grid-area: 1 / 1 / 3 / 2; }
+  .art { grid-area: 1 / 2; margin-top: 7px; }
+  .visit { grid-area: 2 / 2; }
+  /* Without a button the picture has the whole column, and stays in view beside long text. */
+  .art:not(:has(~ .visit)) {
+    grid-row: 1 / 3;
+    position: sticky;
+    top: 24px;
+    max-width: min(600px, (100vh - 48px) * 1.2);
+  }
+}

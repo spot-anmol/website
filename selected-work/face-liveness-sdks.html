@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face Liveness SDKs for UIDAI Aadhaar: selected work by Anmol Gupta</title>
+<meta name="description" content="Face liveness SDKs that tell a live person from a photo during Aadhaar KYC, for telecom operators with a combined user base of 12M. Designed by Anmol Gupta.">
+<meta property="og:title" content="Face Liveness SDKs for UIDAI Aadhaar: selected work by Anmol Gupta">
+<meta property="og:description" content="Face liveness SDKs that tell a live person from a photo during Aadhaar KYC, for telecom operators with a combined user base of 12M. Designed by Anmol Gupta.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://spot-anmol.github.io/website/assets/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&family=Mukta:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/work.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="../index.html">Anmol Gupta</a>
+  <button class="menu" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="../index.html#work" aria-current="page">Work</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../pages/blog.html">Writing</a>
+    <a href="../pages/resume.html">Resume</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="strip"></div>
+  <article class="wrap article work-page">
+    <div class="page-head">
+      <h1>Face Liveness SDKs for UIDAI Aadhaar</h1>
+      <p>Telling a live person from a photo during Aadhaar KYC.</p>
+    </div>
+    <div class="cols">
+      <svg class="art" viewBox="0 0 480 400" role="img" aria-label="Illustration: a live person’s face, drawn with depth and marked with a tick, next to a flat printed photo of the same face, marked with a cross.">
+        <path fill="#b9d1d9" d="M0 400 0 180 70 120 140 170 240 92 330 164 420 110 480 160 480 400Z"/>
+        <path fill="#a3c0ca" d="M70 120 140 170 121.1 207.5 99.4 173.5 84 195 65.8 151.5ZM240 92 330 164 305.7 218 277.8 169 258 200 234.6 137.4ZM420 110 480 160 463.8 197.5 445.2 163.5 432 185 416.4 141.5Z"/>
+        <path fill="#c9dde3" d="M70 120 31.5 153.6 46.2 168 54.6 151.2ZM240 92 185 135.7 206 154.4 218 132.6ZM420 110 370.5 140.2 389.4 153.2 400.2 138.1Z"/>
+        <path fill="#82a9b3" d="M0 400 0 250 100 214 220 246 350 204 480 240 480 400Z"/>
+        <path fill="#64909c" d="M100 214 220 246 187.6 270 150.4 248.2 124 262 92.8 234.2ZM350 204 480 240 444.9 267 404.6 242.5 376 258 342.2 226.7Z"/>
+        <path fill="#9bbdc5" d="M100 214 45 234.2 66 242.8 78 232.7ZM350 204 278.5 227.5 305.8 237.6 321.4 225.8Z"/>
+        <path fill="#548490" d="M18.8 314 38 251.6 93.2 234.8 150.8 234.8 206 251.6 225.2 314Z"/>
+        <path fill="#2f5b67" d="M129.2 261.2 150.8 234.8 206 251.6 225.2 314 138.8 314Z"/>
+        <path fill="#9bbdc5" d="M98 208.4 122 218 122 263.6 93.2 237.2Z"/>
+        <path fill="#64909c" d="M146 208.4 122 218 122 263.6 150.8 237.2Z"/>
+        <path fill="#173b45" d="M57.2 148.4 52.4 98 74 59.6 112.4 45.2 153.2 50 182 74 191.6 110 186.8 148.4 177.2 122 158 86 86 90.8 66.8 122Z"/>
+        <path fill="#dbe8ec" d="M122 83.6 83.6 88.4 76.4 116 111.2 120.8 122 118.4Z"/>
+        <path fill="#b9d1d9" d="M83.6 88.4 62 114.8 65.6 141.2 76.4 116Z"/>
+        <path fill="#a3c0ca" d="M76.4 116 111.2 120.8 112.4 143.6 89.6 149.6 65.6 141.2Z"/>
+        <path fill="#d3e3e8" d="M89.6 149.6 112.4 143.6 108.8 168.8 89.6 170Z"/>
+        <path fill="#b9d1d9" d="M65.6 141.2 89.6 149.6 89.6 170 75.2 196.4 63.2 162.8Z"/>
+        <path fill="#9bbdc5" d="M89.6 170 75.2 196.4 100.4 225.2 99.2 190.4Z"/>
+        <path fill="#c0d6dd" d="M89.6 170 108.8 168.8 122 173.6 122 186.8 99.2 190.4Z"/>
+        <path fill="#eef4f3" d="M111.2 120.8 122 118.4 122 165.2 122 173.6 108.8 168.8 112.4 143.6Z"/>
+        <path fill="#d3e3e8" d="M99.2 190.4 122 203.6 122 231.2 100.4 225.2Z"/>
+        <path fill="#b9d1d9" d="M122 83.6 160.4 88.4 167.6 116 132.8 120.8 122 118.4Z"/>
+        <path fill="#82a9b3" d="M160.4 88.4 182 114.8 178.4 141.2 167.6 116Z"/>
+        <path fill="#739ca7" d="M167.6 116 132.8 120.8 131.6 143.6 154.4 149.6 178.4 141.2Z"/>
+        <path fill="#9bbdc5" d="M154.4 149.6 131.6 143.6 135.2 168.8 154.4 170Z"/>
+        <path fill="#739ca7" d="M178.4 141.2 154.4 149.6 154.4 170 168.8 196.4 180.8 162.8Z"/>
+        <path fill="#64909c" d="M154.4 170 168.8 196.4 143.6 225.2 144.8 190.4Z"/>
+        <path fill="#8db3bc" d="M154.4 170 135.2 168.8 122 173.6 122 186.8 144.8 190.4Z"/>
+        <path fill="#82a9b3" d="M132.8 120.8 122 118.4 122 165.2 122 173.6 135.2 168.8 131.6 143.6Z"/>
+        <path fill="#9bbdc5" d="M144.8 190.4 122 203.6 122 231.2 143.6 225.2Z"/>
+        <path fill="#173b45" d="M57.2 148.4 52.4 98 74 59.6 112.4 45.2 122 66.8 88.4 86 71.6 112.4 63.2 141.2Z"/>
+        <path fill="#214c58" d="M74 59.6 112.4 45.2 122 66.8 88.4 86 66.8 105.2Z"/>
+        <path fill="#12323b" d="M112.4 45.2 153.2 50 182 74 191.6 110 186.8 148.4 180.8 141.2 172.4 112.4 153.2 86 122 83.6 88.4 88.4 122 66.8Z"/>
+        <path fill="#fbfdfd" d="M80 135.2 93.2 128 107.6 136.4 94.4 141.2Z"/>
+        <path fill="#173b45" d="M87.2 131.6 98 131 99.2 138.8 88.4 140Z"/>
+        <path fill="#173b45" d="M75.2 117.2 92 111.2 111.2 117.2 110 122 92 117.2Z"/>
+        <path fill="#fbfdfd" d="M164 135.2 150.8 128 136.4 136.4 149.6 141.2Z"/>
+        <path fill="#173b45" d="M154.4 131.6 143.6 131 142.4 138.8 153.2 140Z"/>
+        <path fill="#173b45" d="M168.8 117.2 152 111.2 132.8 117.2 134 122 152 117.2Z"/>
+        <path fill="#3f6f7b" d="M100.4 190.4 114.8 186.8 122 189.2 129.2 186.8 143.6 190.4 131.6 198.8 112.4 198.8Z"/>
+        <path fill="#173b45" d="M0 400 0 304 110 290 240 306 370 292 480 304 480 400Z"/>
+        <path fill="#12323b" d="M110 290 240 306 204.9 318 164.6 307.1 136 314 102.2 300.1ZM370 292 480 304 450.3 313 416.2 304.8 392 310 363.4 299.6Z"/>
+        <path fill="#214c58" d="M110 290 49.5 297.8 72.6 301.2 85.8 297.3ZM370 292 298.5 299.8 325.8 303.2 341.4 299.3Z"/>
+        <path fill="none" stroke="#173b45" stroke-width="5" d="M28 62V32H58M186 32H216V62M216 232V262H186M58 262H28V232"/>
+        <path fill="#64909c" d="M288.6 34.2 466 49.7 446.3 274.8 268.9 259.3Z"/>
+        <path fill="#fbfdfd" d="M282.3 26.6 459.6 42.1 439.9 267.2 262.6 251.7Z"/>
+        <path fill="#c9dfe8" d="M293.2 39.6 446.6 53 430.4 238.3 277 224.9Z"/>
+        <g transform="rotate(5 362 148)">
+        <path fill="#64909c" d="M299 230 307 214 339 204 383 204 415 214 423 230Z"/>
+        <path fill="#a3c0ca" d="M344 180 378 180 381 208 361 220 341 208Z"/>
+        <path fill="#3f6f7b" d="M307 132 303 90 321 58 353 46 387 50 411 70 419 100 415 132Z"/>
+        <path fill="#c9dde3" d="M361 78 329 82 311 104 312 144 322 172 343 196 361 201 379 196 400 172 410 144 411 104 393 82Z"/>
+        <path fill="#c9dde3" d="M326 121 337 115 349 122 338 126Z"/>
+        <path fill="#3f6f7b" d="M332 118 341 117.5 342 124 333 125Z"/>
+        <path fill="#3f6f7b" d="M322 106 336 101 352 106 351 110 336 106Z"/>
+        <path fill="#c9dde3" d="M396 121 385 115 373 122 384 126Z"/>
+        <path fill="#3f6f7b" d="M388 118 379 117.5 378 124 387 125Z"/>
+        <path fill="#3f6f7b" d="M400 106 386 101 370 106 371 110 386 106Z"/>
+        <path fill="#64909c" d="M343 167 355 164 361 166 367 164 379 167 369 174 353 174Z"/>
+        <path fill="none" stroke="#64909c" stroke-width="2.5" d="M361 122 353 147 365 149"/>
+        </g>
+        <path fill="#a3c0ca" d="M443.2 229.4 439.9 267.2 400.1 263.8Z"/>
+        <path fill="#dfeaee" d="M402 263.9 443 231.4 409.3 226.4Z"/>
+        <text class="big w" x="70" y="356">Live person</text>
+        <text class="big w" x="346" y="356">Photo</text>
+        <path fill="#fbfdfd" d="M28 332 58 332 58 362 28 362Z"/>
+        <path fill="none" stroke="#173b45" stroke-width="4.8" d="M34.8 347.3 41.2 353.8 52 340.7"/>
+        <path fill="#b82e55" stroke="#fff" stroke-width="2.5" d="M304 332H334V362H304Z"/>
+        <path stroke="#fff" stroke-width="4.5" d="M312 340 326 354M326 340 312 354"/>
+      </svg>
+      <div class="prose">
+        <p><strong>Problem.</strong> A face check is only useful if there is a real person in front of the camera. Without a liveness check, someone could hold up a photo of another person and pass as them.</p>
+        <p><strong>What I built.</strong> I designed the architecture of the SDKs that tell the two apart during Aadhaar KYC. An SDK is a ready-made component, so the same check can be built into other apps.</p>
+        <p><strong>Platforms.</strong> The SDKs started on Android. I then led their move to iOS, Windows and Linux.</p>
+        <p><strong>Impact.</strong> They supported fraud-proof KYC for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.</p>
+      </div>
+    </div>
+    <p class="back"><a class="btn-quiet" href="../index.html#work">Back to selected work</a></p>
+  </article>
+</main>
+<footer class="end">
+  <p>Anmol Gupta</p>
+  <nav aria-label="Elsewhere">
+    <a href="mailto:gupta.anmol103@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/spot-anmol/">LinkedIn</a>
+    <a href="https://github.com/spot-anmol">GitHub</a>
+    <a href="https://topmate.io/spot_anmol">Topmate</a>
+  </nav>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,29 +1,24 @@
 # My Website
 
-Anmol Gupta's personal profile & portfolio site. Static HTML/CSS/JS, served via GitHub Pages.
+Anmol Gupta's profile site: experience, case studies, writing and a one-page resume.
 
 **Live at:** https://spot-anmol.github.io/website/
 
-## Structure
+Hand-written HTML, CSS and JavaScript with no build step, served by GitHub Pages from `main`.
 
 ```
-index.html          Homepage (single-page fullPage.js scroller)
-posts/              Blog articles
-case-studies/       AI-engineering case studies
-pages/              Blog listing, awards, certifications
-assets/
-  css/ js/ fonts/   Shared theme (TemplateMo + Bootstrap)
-  images/           Images and favicon
-  docs/             PDFs
-  css/article.css   Themed layout for posts, case studies & the blog listing
+index.html       Homepage
+pages/           Writing list, resume, awards, certifications
+posts/           Articles
+selected-work/   One page for each item in Selected work
+assets/          CSS, JS, images, PDFs
+tools/           build-resume.sh, which makes the resume PDF
+tests/           Link and layout checks
 ```
 
-## Develop
-
-No build step. Edit files and preview locally over HTTP so relative paths resolve:
-
 ```
-python3 -m http.server 8000   # http://localhost:8000
+python3 -m http.server 8000      # preview at http://localhost:8000
+node tests/static.mjs            # page checks
+node tests/browser.mjs           # layout checks (needs Chrome)
+bash tools/build-resume.sh       # rebuild the PDF after editing the resume
 ```
-
-Deploy by pushing to `main` — GitHub Pages serves the repo root directly.

@@ -1,3 +1,5 @@
 .DS_Store
 *.log
 Profile.pdf
+/docs/
+/.superpowers/
