@@ -643,7 +643,7 @@ We later extended the product for Ford India dealerships. Staff marked their att
 
 ### My role
 
-I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. I built its engineering and product systems from the ground up, and led this product as it scaled.
+I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. I built its engineering and product systems from the ground up, and co-led this product as it scaled.
 
 [View website](https://timble.co.in)
 
@@ -684,7 +684,7 @@ I designed the architecture of the SDKs, which means how the parts fit together.
 
 ### Results and my role
 
-The SDKs supported fraud-proof KYC for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.
+The SDKs helped protect KYC from fraud for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.
 
 ---
 
