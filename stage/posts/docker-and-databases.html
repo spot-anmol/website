@@ -45,8 +45,8 @@
       <p>How to do it? Simple, just the following:</p>
       <ol>
         <li><code>docker volume create my-volume</code></li>
-        <li><code>docker run --mount source=my-volume,target=/app</code></li>
-        <li><code>docker run ~/nginxlogs:/var/log/nginx</code></li>
+        <li><code>docker run -d --mount source=my-volume,target=/app nginx</code></li>
+        <li><code>docker run -d -v ~/nginxlogs:/var/log/nginx nginx</code></li>
       </ol>
       <p>In AWS, it can be done with EFS (<a href="https://aws.amazon.com/blogs/compute/using-amazon-efs-to-persist-data-from-amazon-ecs-containers/">Details</a>). Though Docker provides easy scaling, easier CI/CD, codification of the infrastructure, it is not usually recommended for database workloads as the complications exceed the benefits (in production environments). At development stages the same can prove to be useful to test and try different DB variations.</p>
       <p>In summary, to save yourself from unnecessary complications, running the DB on a standard VPS or using AWS RDS would be a better choice (<a href="https://aws.amazon.com/rds/">LINK</a>).</p>
