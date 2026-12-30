@@ -19,6 +19,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 | `assets/js/home.js` | hero depth and contact form (posts to Formspree) |
 | `assets/docs/` | resume PDF and the PDFs embedded by two posts |
 | `tools/build-resume.sh` | makes the resume PDF from its page |
+| `tools/build-search-files.py` | makes `sitemap.xml`, `llms.txt` and `llms-full.txt` from the pages; never edit those three by hand |
 | `tests/` | link, fact and layout checks |
 
 ## Rules
@@ -78,4 +79,6 @@ node tests/browser.mjs                # layout and menu in headless Chrome
 python3 -m http.server 8000           # preview at http://localhost:8000
 ```
 
-Deploy by pushing to `main`; the site goes live directly. Push only when asked.
+After changing, adding or removing a page, run `python3 tools/build-search-files.py` and commit what it writes. Each page needs its own `canonical` and `og:url` address; the script stops if a canonical is wrong.
+
+Deploy by pushing to `main`; the site goes live directly. The owner wants finished, checked changes pushed straight away.

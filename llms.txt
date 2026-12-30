@@ -1,0 +1,40 @@
+# Anmol Gupta
+
+> Anmol Gupta is VP of Product at TestMu AI, building enterprise AI products and the teams behind them. Work, experience, writing and contact.
+
+## Profile
+
+- [Homepage](https://spot-anmol.github.io/website/): Anmol Gupta is VP of Product at TestMu AI, building enterprise AI products and the teams behind them. Work, experience, writing and contact.
+- [Resume](https://spot-anmol.github.io/website/pages/resume.html): One-page resume of Anmol Gupta, Vice President of Product Management at TestMu AI, to read online or download as a PDF.
+- [Awards and appreciations](https://spot-anmol.github.io/website/pages/awards.html): Awards, scholarships and grants received by Anmol Gupta, including research and innovation awards at IIT Delhi.
+- [Digital certifications](https://spot-anmol.github.io/website/pages/certifications.html): Anmol Gupta’s certificates in AI, machine learning, data analytics, Python, Django, DevOps, databases and project management.
+
+## Selected work
+
+- [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html): A set of AI skills that automates and checks product management work: scoping, delivery checks, follow-ups, release closure and PLG funnel checks in Amplitude.
+- [KaneAI](https://spot-anmol.github.io/website/selected-work/kaneai.html): KaneAI is an AI agent that plans, writes and runs software tests from plain language. Anmol Gupta leads product for its largest enterprise deal.
+- [TestMu Embody](https://spot-anmol.github.io/website/selected-work/testmu-embody.html): TestMu Embody gives AI agents a cloud browser on demand, plus real phones, Macs and Linux machines. Part of the TestMu AI product line Anmol Gupta works on.
+- [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html): HyperExecute is a test orchestration platform that splits a large test suite across many machines. It is behind LambdaTest’s largest enterprise deal.
+- [Timble Glance](https://spot-anmol.github.io/website/selected-work/timble-glance.html): Timble Glance cut bank KYC checks from 12 minutes to under 30 seconds and processed 600K+ applications in 5 months. Built at Timble by Anmol Gupta’s team.
+- [Timble Paperless Attendance](https://spot-anmol.github.io/website/selected-work/timble-paperless-attendance.html): An attendance system for institutions that replaced the paper register, with 4K+ daily active users. Built at Timble, where Anmol Gupta was Co-Founder and CTO.
+- [Face Liveness SDKs for UIDAI Aadhaar](https://spot-anmol.github.io/website/selected-work/face-liveness-sdks.html): Face liveness SDKs that tell a live person from a photo during Aadhaar KYC, for telecom operators with a combined user base of 12M. Designed by Anmol Gupta.
+
+## Writing
+
+- [Writing and case studies](https://spot-anmol.github.io/website/pages/blog.html): Case studies on AI engineering and notes on product management, productivity and building things, by Anmol Gupta.
+- [Product Development: A PM Perspective](https://spot-anmol.github.io/website/posts/product-development-a-pm-perspective.html): Product development from a product manager's perspective — a slide deck.
+- [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html): The OCD framework for remote product management — Organise, Communicate, Delegate — and how to resolve ambiguity across many stakeholders.
+- [Creating Irresistible Products](https://spot-anmol.github.io/website/posts/creating-irresistible-products.html): Notes on creating irresistible products — a slide deck.
+- [Influencing Without Authority](https://spot-anmol.github.io/website/posts/influencing-without-authority.html): PMs don't have authority over people the way a CEO does — here's how to get things done anyway: build relationships, align incentives, escalate, and be creative.
+- [Tips & Tricks Beyond Textbooks](https://spot-anmol.github.io/website/posts/tips-and-tricks-product-management.html): Product management tips beyond the textbooks, shared by Microsoft product leader Vishal Anil — across People, Process and Technology.
+- [Do You Want This Too? Part 1](https://spot-anmol.github.io/website/posts/do-you-want-this-too-part-1.html): A few chat-app feature ideas — group-specific locks, preserving message order on forward, reordering photos, and forwarding photo captions.
+- [Increase Productivity at Workplace](https://spot-anmol.github.io/website/posts/increase-productivity.html): A short summary of practical measures to increase productivity at the workplace — smaller pull requests, shipping small, and continuous learning.
+- [Docker and Databases](https://spot-anmol.github.io/website/posts/docker-and-databases.html): Can Docker run a database? A short, practical note on volumes, bind mounts, EFS, and when a managed DB is the better call.
+- [Must-Try Python Packages](https://spot-anmol.github.io/website/posts/must-try-python-packages.html): A short list of must-try Python packages: Pillow, Dash, JMESPath and Requests.
+- [Fun Apps to Try During Lockdown](https://spot-anmol.github.io/website/posts/fun-apps-to-try-during-lockdown.html): Like building things? Here are some fun apps to try during lockdown — a to-do app, a drag-and-drop list, a user admin dashboard and a Trello clone.
+- [Free Websites for Datasets](https://spot-anmol.github.io/website/posts/free-websites-for-datasets.html): A list of free websites to find datasets for ML and AI — Kaggle, AWS, UCI, Google Dataset Search, Microsoft and more.
+
+## Optional
+
+- [Resume PDF](https://spot-anmol.github.io/website/assets/docs/anmol-gupta-resume.pdf): one-page resume to download
+- [Full text](https://spot-anmol.github.io/website/llms-full.txt): the text of every page in one file

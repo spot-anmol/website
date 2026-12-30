@@ -1,0 +1,845 @@
+# Anmol Gupta
+
+> Anmol Gupta is VP of Product at TestMu AI, building enterprise AI products and the teams behind them. Work, experience, writing and contact.
+
+---
+
+Source: https://spot-anmol.github.io/website/
+
+## I build enterprise AI products and the teams behind them.
+
+VP of Product at TestMu AI. Former founder, IIT Delhi graduate.
+
+[View one-page resume](https://spot-anmol.github.io/website/pages/resume.html)
+
+Finding my Everest
+
+### Selected work
+
+#### AI work at TestMu AI
+
+##### [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html)
+
+Scoping, delivery checks, follow-ups and PLG funnel checks, run as AI skills that verify their own work.
+
+##### [KaneAI](https://spot-anmol.github.io/website/selected-work/kaneai.html)
+
+Lead product for the largest enterprise deal of KaneAI, the AI agent that plans and writes tests from plain language.
+
+##### [TestMu Embody](https://spot-anmol.github.io/website/selected-work/testmu-embody.html)
+
+Browser infrastructure for AI agents: cloud Chrome on demand for agentic flows, plus real phones, Macs and Linux machines.
+
+##### [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html)
+
+The AI test orchestration platform behind LambdaTest’s largest enterprise deal, worth multiple millions.
+
+#### Work as a Co-Founder
+
+##### [Timble Glance](https://spot-anmol.github.io/website/selected-work/timble-glance.html)
+
+Bank KYC checks cut from 12 minutes to under 30 seconds. 600K+ applications processed in 5 months.
+
+##### [Timble Paperless Attendance](https://spot-anmol.github.io/website/selected-work/timble-paperless-attendance.html)
+
+4K+ daily active users and 80%+ better operational efficiency. Extended with e‑training for Ford India.
+
+##### [Face Liveness SDKs for UIDAI Aadhaar](https://spot-anmol.github.io/website/selected-work/face-liveness-sdks.html)
+
+Face checks for Aadhaar KYC at telecom operators with a combined user base of 12M.
+
+### Today
+
+I lead a 30-member product organisation at TestMu AI. Delivery has scaled 3.5x in a year, and the product lines I lead contribute $7M+ in revenue.
+
+### Experience
+
+Dec 2025 to now
+
+#### Vice President of Product Management
+
+TestMu AI
+
+- Own product strategy for the enterprise AI-native platform.
+- Built and lead a 30-member cross-functional product organisation.
+- Scaled delivery 3.5x in a year.
+- Started the company's AI-native product lines.
+- Built an AI-powered system that runs product operations.
+- Drive planning against enterprise revenue targets; lead product lines contributing $7M+.
+- Oversee AI capability integration with enterprise-grade reliability standards.
+
+Oct 2024 to Dec 2025
+
+#### Director of Product Management
+
+LambdaTest
+
+- Led platform strategy across enterprise testing infrastructure.
+- Established roadmap governance and prioritisation frameworks.
+- Strengthened alignment across Product, Engineering and GTM; partnered on packaging and enterprise deal support.
+
+May 2021 to Oct 2024
+
+#### Senior Product Manager
+
+LambdaTest
+
+- Led development of the Unified Test Execution Cloud Platform.
+- Owned end-to-end delivery across automation, infrastructure and performance.
+- Drove cross-functional execution and mentored Associate PMs.
+
+Mar 2017 to Apr 2021
+
+#### Co-Founder and CTO
+
+Timble Technologies
+
+- Co-founded and scaled a bootstrapped AI-driven SaaS company across fintech and institutional platforms.
+- Grew the team from 5 to 40; built engineering and product systems from the ground up.
+- Launched an AI-based KYC automation platform ([timble.ai](https://timble.ai)), processing 600K+ applications within 5 months and cutting verification from 12 minutes to under 30 seconds.
+- Scaled an institutional SaaS deployment ([timble.co.in](https://timble.co.in)) to 4K+ daily active users, improving operational efficiency by 80%+.
+
+Oct 2013 to Oct 2016
+
+#### Co-Founder
+
+Student Eduventures
+
+- Siren: scaled a tech-enabled ambulance dispatch pilot to 120 ambulances and 30 hospitals across Delhi NCR within 6 months.
+- Study India: built a cloud-based academic resource platform reaching about 5,000 students across 50+ universities.
+
+### What people say
+
+“The research he did as a student has now been shepherded into a fine technology with application in multiple solutions. He is using his abilities well, and I wish more young Indians do so. He is a fine example of what our youth is capable of.”
+
+[Dr. Brejesh Lall](https://www.linkedin.com/in/brejesh-lall-b6787215/) Professor, Indian Institute of Technology, Delhi
+
+“I am a professor at DMS IIT Delhi. I am happy to endorse Anmol – an extremely talented and competent student.”
+
+[Dr. Sanjay Dhir](https://sanjaydhir.com/) Associate Professor, Strategic Management, Indian Institute of Technology, Delhi
+
+“With his amazing technical and management skills, I am confident that Anmol will be an asset to any work and any field he chooses to pursue.”
+
+[Siddharth Srivastava](https://www.linkedin.com/in/srivastavasiddharth/) Principal Technical Officer at CDAC, Noida
+
+“Anmol is very committed and passionate about his work and is a great asset for any team.”
+
+[Nakul Parameswar](https://www.linkedin.com/in/nakulparameswar/) Assistant Professor in Strategic Management Area at Institute of Rural Management Anand
+
+“The most creative and the most resilient human being I know - hustle is his middle name. Period.”
+
+[Sidhant Goyal](https://www.linkedin.com/in/sidhantgoyal94/) Investment Analyst at Sequoia Capital
+
+### Writing
+
+#### [Product Development: A PM Perspective](https://spot-anmol.github.io/website/posts/product-development-a-pm-perspective.html)
+
+A deck on how products get built, seen through a product manager's lens.
+
+May 15, 2021
+
+#### [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html)
+
+Resolving ambiguity across many stakeholders with the OCD framework.
+
+May 10, 2021
+
+#### [Influencing Without Authority](https://spot-anmol.github.io/website/posts/influencing-without-authority.html)
+
+How PMs get things done without owning the org chart.
+
+May 1, 2021
+
+[All writing and case studies](https://spot-anmol.github.io/website/pages/blog.html)
+
+### About
+
+I was born and brought up in the hills of Himachal Pradesh, and I still love nature and backyard gardening. Meditation helps me focus, and adventure horror games feed my creativity.
+
+- M.Tech, IIT Delhi Electrical, Electronics and Communications Engineering
+- B.Tech, IIT Delhi Electrical, Electronics and Communications Engineering
+- Minor in business management Department of Management Studies (DMS), IIT Delhi
+
+[Awards](https://spot-anmol.github.io/website/pages/awards.html) [Certifications](https://spot-anmol.github.io/website/pages/certifications.html)
+
+### Contact
+
+Send a message here, or write to [gupta.anmol103@gmail.com](mailto:gupta.anmol103@gmail.com).
+
+---
+
+Source: https://spot-anmol.github.io/website/pages/resume.html
+
+One-page resume
+
+[Download PDF](https://spot-anmol.github.io/website/assets/docs/anmol-gupta-resume.pdf)
+
+## Anmol Gupta
+
+- [gupta.anmol103@gmail.com](mailto:gupta.anmol103@gmail.com)
+- [linkedin.com/in/spot-anmol](https://www.linkedin.com/in/spot-anmol/)
+- [github.com/spot-anmol](https://github.com/spot-anmol)
+- [spot-anmol.github.io/website](https://spot-anmol.github.io/website/)
+
+### Summary
+
+- 9+ years in technology and product leadership, from founder to VP
+- Lead a 30-member cross-functional product organisation
+- Strong technical & business expertise
+
+### Experience
+
+#### Vice President of Product Management : TestMu AI Dec 2025 - Present
+
+- Own product strategy for the enterprise AI-native platform; oversee AI capability integration with enterprise-grade reliability standards
+- Built and lead a 30-member cross-functional product organisation
+- Plan against enterprise revenue targets; lead product lines contributing $7M+
+- Started the company’s AI-native product lines; scaled delivery 3.5x in a year
+- Built an AI-powered system that runs product operations
+
+#### Director of Product Management : LambdaTest Oct 2024 - Dec 2025
+
+- Led platform strategy across enterprise testing infrastructure
+- Established roadmap governance and prioritisation frameworks
+- Strengthened alignment across Product, Engineering and GTM; partnered on packaging and enterprise deal support
+
+#### Senior Product Manager : LambdaTest May 2021 - Oct 2024
+
+- Led development of the Unified Test Execution Cloud Platform
+- Owned end-to-end delivery across automation, infrastructure and performance
+- Drove cross-functional execution and mentored Associate PMs
+
+#### Co-Founder & CTO : Timble Technologies Pvt Ltd Mar 2017 - Apr 2021
+
+- Co-founded a bootstrapped AI SaaS company across fintech & institutional platforms
+- Grew the team from 5 to 40; built engineering and product systems from scratch
+
+##### [Timble Glance (FinTech SaaS)](https://timble.ai)
+
+- Cut bank KYC from 12 minutes to under 30 seconds by combining 16+ services
+- Automated customer risk assessment with OCR and data analytics
+- Processed 600K+ customer applications within 5 months of launch
+
+##### [Timble Paperless Attendance](https://timble.co.in)
+
+- Scaled an institutional SaaS deployment to 4K+ daily active users
+- Improved operational efficiency by 80%+
+- Extended the product with e-training for Ford India dealerships
+
+##### Face Liveness Detection SDKs (UIDAI Aadhaar)
+
+- Designed the SDK architecture that tells a live person from a photo in Aadhaar KYC
+- Supported fraud-proof KYC for telecom operators with a 12M combined user base
+- Migrated the SDKs from Android to iOS, Windows and Linux
+
+### Independent Projects
+
+#### Co-Founder : Student Eduventures Oct 2013 - Oct 2016
+
+- Siren: scaled an ambulance dispatch pilot to 120 ambulances and 30 hospitals across Delhi NCR within 6 months
+- Study India: academic resource platform with ~5,000 students across 50+ universities
+
+#### Rama Motor Group, New Delhi (during college) Sep 2013 - Aug 2016
+
+- Core IT team member: raised conversion 2.5x and achieved 10K customer referrals
+
+### Extra Curricular & Personal Interests
+
+- Student Mentor to 10 freshmen at IIT Delhi, 2014 to 2015
+- Organising committee member, Speranza 2015 and IITD MUN 2012
+- Enjoy gardening and spiritual meditation
+
+### Academic Profile
+
+2017
+
+M.Tech, IIT Delhi
+
+2016
+
+B.Tech, IIT Delhi Both in Electrical, Electronics and Communications Engineering
+
+Minor in Business Management, DMS IIT Delhi
+
+### Recognitions
+
+2017
+
+Open House Research Award, IIT Delhi
+
+2016
+
+Technology for a Smarter Campus Award, IIT Delhi
+
+Batch of ’89 Innovation Award, IIT Delhi
+
+2012
+
+Scholarship for meritorious performance in IIT JEE by HP State Government
+
+### Skills
+
+- Enterprise Product Leadership
+- AI Product Management
+- Product Strategy & Prioritisation
+- Research & Analytics
+- MVP & Metrics Planning
+- Stakeholder Management
+
+### Technical Expertise
+
+- AI & ML
+- SDLC
+- AWS & Azure
+- SQL & NoSQL Databases
+
+### Languages
+
+- English (Full Professional)
+- Hindi (Native or Bilingual)
+
+---
+
+Source: https://spot-anmol.github.io/website/pages/awards.html
+
+## Awards and appreciations
+
+### Open House Research Award
+
+IIT Delhi
+
+2017
+
+### Technology for a Smarter Campus Award
+
+IIT Delhi
+
+2016
+
+### Batch of ’89 Innovation Award
+
+IIT Delhi
+
+2016
+
+### Scholarship for meritorious performance in IIT JEE
+
+HP State Government
+
+2012
+
+### Best New Startup
+
+Rendezvous IIT Delhi
+
+### Design Innovation Translational Seed Grant
+
+For Study India
+
+---
+
+Source: https://spot-anmol.github.io/website/pages/certifications.html
+
+## Digital certifications
+
+[See my badges on Credly](https://www.credly.com/users/anmol-gupta.78f2e6d4/badges)
+
+### AI, ML and data analytics
+
+- [#### Machine Learning A-Z](https://www.udemy.com/certificate/UC-ff4bdb51-bec1-4110-8d67-b17d5ca3291a/)
+
+Hands-On Python & R in Data Science
+
+- [#### Deep Learning A-Z](https://www.udemy.com/certificate/UC-4f253d48-d9c7-4647-888f-8a39bdde2396/)
+
+Hands-On Artificial Neural Networks
+
+- [#### Learning Python](https://www.udemy.com/certificate/UC-3aa13645-3b86-4729-a539-4eb897907d07/)
+
+for Data Analysis and Visualization
+
+### Python and Django
+
+- [#### Python and Django](https://www.udemy.com/certificate/UC-398c6164-d50c-43c2-8ac8-25bfcc4f80c1/)
+
+Full Stack Web Developer Bootcamp
+
+- [#### Python Bootcamp](https://www.udemy.com/certificate/UC-352a3551-c38e-46e6-b3fa-c3478ef139f6/)
+
+From Zero to Hero in Python
+
+- [#### Build a Backend REST API](https://www.udemy.com/certificate/UC-4754a091-4672-4a2a-a011-d11d206dd137/)
+
+with Python & Django
+
+### DevOps and DBMS
+
+- [#### The Complete SQL Bootcamp](https://www.udemy.com/certificate/UC-50737388-2bac-4b51-bb21-bec0d8166b0b/)
+- [#### DevOps Project: CI/CD](https://www.udemy.com/certificate/UC-54e06c6c-1762-4c1d-96d3-4affa5f5f09a/)
+
+with Jenkins Ansible Docker Kubernetes
+
+### Project management
+
+- [#### Leadership](https://www.udemy.com/certificate/UC-82a93d48-cc40-4755-841b-71827c8f150f/)
+
+Practical Leadership Skills
+
+- [#### Agile Crash Course](https://www.udemy.com/certificate/UC-3b86b688-e218-46a8-8d7b-080576ae7213/)
+
+Agile Project Management
+
+---
+
+Source: https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html
+
+## An AI PM Harness
+
+Case Study · December 2026
+
+How I turned everyday product management into a set of AI skills that do the work, then check it.
+
+Problem. A lot of product work is careful repetition: scoping requests, chasing dates, confirming that “done” means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.
+
+What I built. An AI PM harness: one working setup where each recurring process is written down as a skill that an AI agent can run. Each skill sets out its inputs, steps, checks and limits. They share the same trackers, so one skill can hand over to the next.
+
+What it covers.
+
+- Scoping: turns a request and its discussion into a clear scope, with acceptance criteria, adoption metrics, a rollout plan, a RICE score and open questions.
+- Delivery checks: reviews an initiative’s status, owner, dates and linked work, then says whether it is on track, at risk or stuck.
+- Portfolio tracking: repeats that review across all open initiatives, person by person, in priority order.
+- Follow-ups: reads the threads, updates the tracker and drafts a short nudge to whoever owes the next step.
+- Release closure: makes sure finished work has documentation before it is announced.
+- PLG funnels: checks product funnels in Amplitude automatically across product lines, so a drop between steps shows up without anyone opening a dashboard. The clean-up of the tracking data is followed in the same way, because a funnel is only as good as its events.
+
+How it stays honest. The AI checks its work against the source. It compares the ticket with the delivery work and the conversation, and shows evidence for each verdict. Unclear points become open questions, not guesses. Messages are always drafts, and a person decides what gets sent.
+
+Impact. Routine product operations now run as repeatable processes that can be inspected and improved. Every initiative gets the same checks, gaps show up earlier, and more of my time goes to deciding what to build. A new process becomes a new skill, not a new habit to remember.
+
+Stack: Claude · custom skills · Jira, Slack and Amplitude through MCP connectors · HTML trackers and reports.
+
+---
+
+Source: https://spot-anmol.github.io/website/selected-work/kaneai.html
+
+## KaneAI
+
+An AI agent that plans, writes and runs software tests from plain language.
+
+Problem. Automated tests usually mean scripts. Someone has to write them, and they tend to break when a screen changes.
+
+What it does. You describe a test the way you would explain it to a colleague. KaneAI turns that into a plan, writes the steps and runs them on web and mobile apps. When the interface changes, it updates the affected steps and shows what is different.
+
+Who stays in control. People do. You review the plan before it runs, and you can pause a run, correct a step and hand control back.
+
+My role. I lead product for KaneAI’s largest enterprise deal. I am VP of Product Management at TestMu AI, formerly LambdaTest.
+
+[View website](https://www.testmuai.com/kane-ai/)
+
+---
+
+Source: https://spot-anmol.github.io/website/selected-work/testmu-embody.html
+
+## TestMu Embody
+
+Browser infrastructure for AI agents and agentic flows.
+
+Problem. An AI agent can decide what to do on a website, but it still needs a browser to do it in. Running that browser on your own computer or servers puts the agent close to things it should not touch.
+
+What it does. Embody gives an agent a Chrome browser in the cloud when it needs one. The agent connects with tools such as Playwright and works through the flow there: opening pages, filling in forms, checking a new release.
+
+Beyond the browser. Some tasks need a whole device. Through the same service, an agent can use a real phone, a Mac or a Linux machine, then release it. Each session is wiped after use.
+
+My role. Embody is part of the TestMu AI product line I work on as VP of Product Management.
+
+[View website](https://www.testmuai.com/embody/)
+
+---
+
+Source: https://spot-anmol.github.io/website/selected-work/hyperexecute.html
+
+## HyperExecute
+
+A test orchestration platform that runs large test suites in parallel.
+
+Problem. Tests that run one after another keep a team waiting. Splitting them across machines by hand means looking after both the machines and the split.
+
+What it does. HyperExecute takes the automated tests a team already has and spreads them across many cloud machines. As a machine becomes free, it picks up the next test. The test and its browser run on the same machine, so commands do not have to cross a network.
+
+When tests fail. It reads the logs to suggest the root cause, and points out tests that pass and fail without a clear reason.
+
+Impact. HyperExecute is the platform behind LambdaTest’s largest enterprise deal, worth multiple millions. LambdaTest is now TestMu AI, where I am VP of Product Management.
+
+[View website](https://www.testmuai.com/hyperexecute/)
+
+---
+
+Source: https://spot-anmol.github.io/website/selected-work/timble-glance.html
+
+## Timble Glance
+
+Bank KYC checks, cut from 12 minutes to under 30 seconds.
+
+Problem. Before a bank accepts a customer, it has to check who they are. Each of these KYC checks took about 12 minutes.
+
+What it does. Timble Glance brings 16+ services together, so the separate checks run as one. It reads documents with OCR and uses data analytics to automate the customer’s risk assessment.
+
+My role. I was Co-Founder and CTO of Timble Technologies, a bootstrapped company. I built its engineering and product systems from the ground up and grew the team from 5 to 40.
+
+Impact. Verification went from 12 minutes to under 30 seconds. The platform processed 600K+ customer applications within 5 months of launch.
+
+[View website](https://timble.ai)
+
+---
+
+Source: https://spot-anmol.github.io/website/selected-work/timble-paperless-attendance.html
+
+## Timble Paperless Attendance
+
+Attendance for institutions, without the paper register.
+
+Problem. Attendance is a small job that has to be done every day. On paper, it takes time to record and more time to keep in order.
+
+What it does. Timble Paperless Attendance moved that register into software for institutions. We later extended it with e‑training for Ford India dealerships, so attendance and learning sat in one product.
+
+My role. I was Co-Founder and CTO of Timble Technologies. I built its engineering and product systems from the ground up, and led this product as it scaled.
+
+Impact. It reached 4K+ daily active users and improved operational efficiency by 80%+.
+
+[View website](https://timble.co.in)
+
+---
+
+Source: https://spot-anmol.github.io/website/selected-work/face-liveness-sdks.html
+
+## Face Liveness SDKs for UIDAI Aadhaar
+
+Telling a live person from a photo during Aadhaar KYC.
+
+Problem. A face check is only useful if there is a real person in front of the camera. Without a liveness check, someone could hold up a photo of another person and pass as them.
+
+What I built. I designed the architecture of the SDKs that tell the two apart during Aadhaar KYC. An SDK is a ready-made component, so the same check can be built into other apps.
+
+Platforms. The SDKs started on Android. I then led their move to iOS, Windows and Linux.
+
+Impact. They supported fraud-proof KYC for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.
+
+---
+
+Source: https://spot-anmol.github.io/website/pages/blog.html
+
+## Writing and case studies
+
+Case studies from recent AI work, and shorter notes on product management and building things.
+
+### Case studies
+
+#### [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html)
+
+Scoping, delivery checks, follow-ups and PLG funnel checks, run as AI skills that verify their own work.
+
+Dec 2026
+
+### Notes
+
+#### [Product Development: A PM Perspective](https://spot-anmol.github.io/website/posts/product-development-a-pm-perspective.html)
+
+A deck on how products get built, seen through a product manager's lens.
+
+May 15, 2021
+
+#### [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html)
+
+Resolving ambiguity across many stakeholders with the OCD framework.
+
+May 10, 2021
+
+#### [Creating Irresistible Products](https://spot-anmol.github.io/website/posts/creating-irresistible-products.html)
+
+A deck on what makes a product impossible to put down.
+
+May 5, 2021
+
+#### [Influencing Without Authority](https://spot-anmol.github.io/website/posts/influencing-without-authority.html)
+
+How PMs get things done without owning the org chart.
+
+May 1, 2021
+
+#### [Tips & Tricks Beyond Textbooks](https://spot-anmol.github.io/website/posts/tips-and-tricks-product-management.html)
+
+PM lessons across People, Process and Technology.
+
+April 29, 2021
+
+#### [Do You Want This Too? Part 1](https://spot-anmol.github.io/website/posts/do-you-want-this-too-part-1.html)
+
+A few chat-app features that would make life easier for users.
+
+April 17, 2021
+
+#### [Increase Productivity at Workplace](https://spot-anmol.github.io/website/posts/increase-productivity.html)
+
+Practical habits that compound into better output.
+
+January 12, 2021
+
+#### [Docker and Databases](https://spot-anmol.github.io/website/posts/docker-and-databases.html)
+
+Can you run a database in Docker? A short, practical note.
+
+September 16, 2020
+
+#### [Must-Try Python Packages](https://spot-anmol.github.io/website/posts/must-try-python-packages.html)
+
+Four packages worth adding to your toolkit.
+
+August 15, 2020
+
+#### [Fun Apps to Try During Lockdown](https://spot-anmol.github.io/website/posts/fun-apps-to-try-during-lockdown.html)
+
+Build-it projects to keep your hands busy.
+
+July 22, 2020
+
+#### [Free Websites for Datasets](https://spot-anmol.github.io/website/posts/free-websites-for-datasets.html)
+
+Where to find data for your next ML project.
+
+July 10, 2020
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/product-development-a-pm-perspective.html
+
+## Product Development: A PM Perspective
+
+May 15, 2021
+
+A deck on product development from a product manager's perspective.
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/remote-product-management.html
+
+## Remote Product Management
+
+May 10, 2021
+
+What makes the PM job difficult? Dealing with and resolving the ambiguity for all stakeholders. Follow the OCD Framework: Organise ⇒ Communicate ⇔ Delegate.
+
+Multiple stakeholders of the PM are: Analysts, Finance, Operations, Customers, Executives, Legal, Tax, Public Policy. Resolving ambiguity comes under Organise, and managing and convincing stakeholders and their expectations comes under Communicate and Delegate.
+
+### Organise
+
+- Subject deep dive
+- Identify stakeholders
+- Quantitative and qualitative data
+- Problem statement and SMART goals
+- Assemble a team
+- Document storage (SharePoint)
+- Communication channels (Slack)
+- Vision / roadmap / BRDs
+
+### Communicate
+
+- Chat groups for informal communications
+- Screen sharing / video calling
+- Data-driven stories
+- Daily / weekly / biweekly meetings
+- Regular status updates
+
+### Delegate
+
+- Develop a delegation plan and align with key POCs, stakeholders and leadership
+- Brainstorm with your tech and business teams to break down the roadmap into smaller features
+- Assign ownership of individual components to identified POCs based on alignment
+- Develop a tracker with roles and responsibilities clearly defined
+
+### Remember, the main goals are
+
+- Organising for success
+- Communicating efficiently
+- Delegating effectively and communicating continuously
+
+#product management
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/creating-irresistible-products.html
+
+## Creating Irresistible Products
+
+May 5, 2021
+
+Want to create irresistible products? See this deck.
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/influencing-without-authority.html
+
+## Influencing Without Authority
+
+May 1, 2021
+
+PMs are not CEOs, they just manage the product. They do not have authority over people like a CEO does, so how do you get things done? Here's a list of things that might help.
+
+- Build relationships - Build trust and credibility - Share credit for success - Organise team bonding activities
+- Align incentives - Every stakeholder has different incentives - Finding common ground between stakeholders can help you align incentives - Involve your stakeholders early on
+- Share your inputs - Share the inputs and factors that impact decision making with the team so everyone works towards them - This can include user research metrics, and tradeoffs between product impact and risk
+- Escalate up - If stakeholders do not align, escalate up - A top-down approach from execs can help break ties
+- Be creative - Organise a design sprint with all of your key decision makers - Convince others to make part-time contributions to your project
+
+#product management
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/tips-and-tricks-product-management.html
+
+## Tips & Tricks Beyond Textbooks
+
+April 29, 2021
+
+Here's a list of tips & tricks beyond textbooks by Microsoft product leader Vishal Anil. Take a look.
+
+### People
+
+- Be selfless
+- Be relentless and don't have ego
+- You need to have your engineering managers' back
+- Identify the primary stakeholders and get their buy-in first
+- Your opinion vs my opinion vs customer input + data
+- Anchor customers: who define MVP scope. Keep in touch after MVP as well
+
+### Process — first 1–3 months
+
+- Attend every standup and meeting you possibly can
+- Make a list of all acronyms you hear
+- Have 1:1s with every single PM and engineer: be passionate about them
+- Choose 4 things you will do in a day
+- Retrospectives, planning & bringing the team together: set up scenario reviews
+- Quarterly compete analysis: check competition, keep a pulse on them
+
+### Technology
+
+- Study architectures and engineering specs: helps you think about how to create value for the customer
+- Learn about UI/UX: interaction, visual, user research, scenarios, typography, layouts
+- Book: Don't Make Me Think
+- The Day 1 experience: zero friction on day one
+- Notice trends and patterns
+- Taking risk: learn from failures
+
+#product management
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/do-you-want-this-too-part-1.html
+
+## Do You Want This Too? Part 1
+
+April 17, 2021
+
+Would you also like to have the following features in these chat apps? Take a look.
+
+- Lock a specific group. Though there are fingerprint or face locks on the whole app now, a group-specific pin lock facility would be fantastic. For instance, locking an all-guys/girls group.
+- Maintain the order. When I send a few messages to one person and then want to forward the same to someone else, as soon as I select all the messages and forward them, the order gets jumbled. Keeping the same order when forwarded would save quite some time for users.
+- Reordering photos. After selecting multiple photos to send, reordering them becomes a problem. One has to switch between app and gallery to set the correct order. The same could be done inside the app itself.
+- Where is the text? After sending a photo and writing some text with it, if I forward that message to someone else, only the photo gets forwarded and not the text. It would be great if both got forwarded at the same time.
+
+Just a few observations — I believe if turned into features they would make life easier for a lot of users.
+
+#whatsapp #signalapp #telegram
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/increase-productivity.html
+
+## Increase Productivity at Workplace
+
+January 12, 2021
+
+Was going through an article which discussed measures to increase productivity at the workplace. Here's a summary for you all:
+
+- Create smaller pull requests. Never leave a day's work without checking it in.
+- Never check in code that does not compile or breaks the build.
+- Have a clear understanding of the feature before you start to implement it. Ask as many questions as you want to have a clear idea of the requirement.
+- Keep your code simple and well structured. Your teammates should be able to read the code and understand the intended use of it.
+- Focus on shipping small. Break your assignments into smaller logical chunks. Get it clarified and then deliver the smallest possible block of working functionality as requested.
+- Keep a positive attitude towards every piece of feedback.
+- Limit your personal tasks during office hours to a bare minimum. You can always take permission from the manager if you have to take a couple of hours off to attend to unavoidable personal issues.
+- Spend your time and effort to learn technologies that you can actually use to implement something in your workplace.
+- Use the learnings. You will learn more from implementing something on your own than following any tutorial.
+
+#work #productivity
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/docker-and-databases.html
+
+## Docker and Databases
+
+September 16, 2020
+
+These days containerisation is becoming increasingly common but is the same possible for databases? Does Docker support running a database?
+
+I am sure the same question might have crossed your minds as well, not to worry as I have summarised it already for you all.
+
+The data inside a container is ephemeral which makes running stateful workloads difficult. However Docker provides tools (volume & bind mounts) that help in dealing with the state, allowing mounting a location on the host machine to a location in the container where one can store a Database.
+
+How to do it? Simple, just the following:
+
+- `docker volume create my-volume`
+- `docker run -d --mount source=my-volume,target=/app nginx`
+- `docker run -d -v ~/nginxlogs:/var/log/nginx nginx`
+
+In AWS, it can be done with EFS ([Details](https://aws.amazon.com/blogs/compute/using-amazon-efs-to-persist-data-from-amazon-ecs-containers/)). Though Docker provides easy scaling, easier CI/CD, codification of the infrastructure, it is not usually recommended for database workloads as the complications exceed the benefits (in production environments). At development stages the same can prove to be useful to test and try different DB variations.
+
+In summary, to save yourself from unnecessary complications, running the DB on a standard VPS or using AWS RDS would be a better choice ([LINK](https://aws.amazon.com/rds/)).
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/must-try-python-packages.html
+
+## Must-Try Python Packages
+
+August 15, 2020
+
+Here are some must-try Python packages for everyone:
+
+- [Pillow](https://pypi.org/project/Pillow/) — for batch operations on images
+- [Dash](http://dash.plotly.com/) — for building data visualisations
+- [JMESPath](https://jmespath.org/) — declaratively specify how to extract elements from a JSON document
+- [Requests](https://pypi.org/project/requests/) — makes web requests really simple
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/fun-apps-to-try-during-lockdown.html
+
+## Fun Apps to Try During Lockdown
+
+July 22, 2020
+
+Do you like building things? Here are some fun apps you can try during lockdown:
+
+- [To-do App](https://todomvc.com/examples/react/#/) — React
+- [A drag-and-drop list](https://github.com/atlassian/react-beautiful-dnd)
+- [User admin dashboard](https://github.com/indreklasn/laravel-5.4-crud-example)
+- [Trello clone](https://github.com/indreklasn/simple-trello) — React
+
+---
+
+Source: https://spot-anmol.github.io/website/posts/free-websites-for-datasets.html
+
+## Free Websites for Datasets
+
+July 10, 2020
+
+For all the ML and AI enthusiasts out there, here is a list of websites to get the datasets you need:
+
+- [Kaggle](https://www.kaggle.com/datasets)
+- [Amazon](https://registry.opendata.aws/)
+- [UCI](https://archive.ics.uci.edu/ml/index.php)
+- [Google](https://datasetsearch.research.google.com/)
+- [Microsoft](https://msropendata.com/)
+- [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets)
+- [Computer Vision](https://www.visualdata.io/discovery)
