@@ -21,6 +21,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 | `tools/build-resume.sh` | makes the resume PDF from its page |
 | `tools/build-search-files.py` | makes `sitemap.xml`, `llms.txt` and `llms-full.txt` from the pages; never edit those three by hand |
 | `google4359710d8abdbc8c.html` | proves site ownership to Google Search Console; never edit or delete |
+| `README.md`, `.github/images/` | GitHub front page and its four screenshots; retake them after a visible redesign |
 | `tests/` | link, fact and layout checks |
 
 ## Rules
