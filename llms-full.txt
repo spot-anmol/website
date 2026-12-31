@@ -10,7 +10,7 @@ Source: https://spot-anmol.github.io/website/
 
 VP of Product at TestMu AI (formerly LambdaTest). Former founder, IIT Delhi graduate.
 
-[View one-page resume](https://spot-anmol.github.io/website/pages/resume.html)
+[View resume](https://spot-anmol.github.io/website/pages/resume.html)
 
 Climbing my Everest
 
@@ -189,12 +189,15 @@ Send a message here, or write to [gupta.anmol103@gmail.com](mailto:gupta.anmol10
 
 Source: https://spot-anmol.github.io/website/pages/resume.html
 
-One-page resume
+Resume
 
-[Download PDF](https://spot-anmol.github.io/website/assets/docs/anmol-gupta-resume.pdf)
+[Download full resume](https://spot-anmol.github.io/website/assets/docs/anmol-gupta-resume-full.pdf)
 
 ## Anmol Gupta
 
+Vice President of Product Management
+
+- Delhi NCR, India
 - [gupta.anmol103@gmail.com](mailto:gupta.anmol103@gmail.com)
 - [linkedin.com/in/spot-anmol](https://www.linkedin.com/in/spot-anmol/)
 - [github.com/spot-anmol](https://github.com/spot-anmol)
@@ -204,33 +207,74 @@ One-page resume
 
 - 9+ years in technology and product leadership, from founder to VP
 - Lead a team of about 50 people
-- Strong technical & business expertise
+- Lead product lines with $10M+ ARR
+- Scaled delivery 3.5x in a year
+
+### Skills
+
+- Enterprise Product Leadership
+- AI Product Management
+- Product Strategy & Prioritisation
+- Research & Analytics
+- MVP & Metrics Planning
+- Stakeholder Management
+
+### Technical Skills
+
+- AI & ML
+- SDLC
+- AWS & Azure
+- SQL & NoSQL Databases
+
+### Languages
+
+- English (Full Professional)
+- Hindi (Native or Bilingual)
 
 ### Experience
 
-#### Vice President of Product Management : TestMu AI Dec 2025 - Present
+#### Vice President of Product Management Dec 2025 - Present
 
-- Own product strategy for the enterprise AI-native platform; oversee AI capability integration with enterprise-grade reliability standards
-- Lead a cross-functional team of about 50, with five direct reports
-- Lead product lines with $10M+ ARR, enterprise adoption and forward deployments
-- Scaled delivery 3.5x in a year, across roadmap and customer requests
-- Built an AI-powered system that runs product operations
+TestMu AI (formerly LambdaTest)
 
-#### Director of Product Management : LambdaTest Oct 2024 - Dec 2025
+- Own product strategy for the enterprise AI-native platform
+- Lead a team of about 50, including product managers, engineering managers and support, with five direct reports
+- Work directly with engineering managers and product engineers in a flat structure
+- Scaled delivery 3.5x in a year, across roadmap initiatives and the features and enhancements customers asked for
+- Head enterprise adoption and forward deployments, including KaneAI’s largest enterprise deal, and make sure they meet big tech customers’ guidelines
+- Led browser support in TestMu Embody, which gives AI agents a cloud browser to work in
+- Built AI skills that check scope, delivery and release status against the source, with a person approving every message
+- Lead product lines with $10M+ in annual recurring revenue, and plan against enterprise revenue targets
+- Oversee AI capability integration with enterprise-grade reliability standards
+
+#### Director of Product Management Oct 2024 - Dec 2025
+
+TestMu AI (formerly LambdaTest)
 
 - Led platform strategy across enterprise testing infrastructure
-- Established roadmap governance and prioritisation frameworks
-- Strengthened alignment across Product, Engineering and GTM; partnered on packaging and enterprise deal support
+- Brought three teams onto one roadmap and one way of setting priorities, so customer requests were answered in under 1.5 weeks instead of 5
+- Led product for HyperExecute’s largest enterprise deal, from requirements to rollout
+- Got HyperExecute through security and compliance reviews at large technology companies
+- Introduced AI features in HyperExecute, such as AI root cause analysis
+- Worked with Engineering and GTM teams on packaging and enterprise deals
+- Mentored two Associate PMs
 
-#### Senior Product Manager : LambdaTest May 2021 - Oct 2024
+#### Senior Product Manager May 2021 - Oct 2024
+
+TestMu AI (formerly LambdaTest)
 
 - Led development of the Unified Test Execution Cloud Platform
+- Studied how small and medium-sized companies run tests; shaped HyperExecute’s test splitting, caching and fail-fast features
 - Owned end-to-end delivery across automation, infrastructure and performance
-- Drove cross-functional execution and mentored Associate PMs
+- Drove cross-functional execution and mentored an Associate PM
 
-#### Co-Founder & CTO : Timble Technologies Pvt Ltd Mar 2017 - Apr 2021
+### Founder Experience
 
-- Co-founded a bootstrapped AI SaaS company across fintech & institutional platforms
+#### Co-Founder & CTO Mar 2017 - Apr 2021
+
+Timble Technologies Pvt Ltd
+
+- Co-founded Timble and led its technology as CTO, scaling a bootstrapped AI-driven SaaS company across fintech and institutional platforms
 - Grew the team from 5 to 40; built engineering and product systems from scratch
 
 ##### [Timble Glance (FinTech SaaS)](https://timble.ai)
@@ -251,24 +295,27 @@ One-page resume
 - Supported KYC fraud checks for telecom operators (12M combined user base)
 - Migrated the SDKs from Android to iOS, Windows and Linux
 
-### Independent Projects
+### Early Ventures
 
-#### Co-Founder : Student Eduventures Oct 2013 - Oct 2016
+#### Co-Founder Oct 2013 - Oct 2016
+
+Student Eduventures
 
 - Siren: scaled an ambulance dispatch pilot to 120 ambulances and 30 hospitals across Delhi NCR within 6 months
 - Study India: academic resource platform with ~5,000 students across 50+ universities
 
-#### Rama Motor Group, New Delhi (during college) Sep 2013 - Aug 2016
+#### Core IT Team Member (during college) Sep 2013 - Aug 2016
 
-- Core IT team member: raised conversion 2.5x and achieved 10K customer referrals
+Rama Motor Group, New Delhi
 
-### Extra Curricular & Personal Interests
+- Raised conversion 2.5x and achieved 10K customer referrals
+
+### Extra-Curricular
 
 - Student Mentor to 10 freshmen at IIT Delhi, 2014 to 2015
 - Organising committee member, Speranza 2015 and IITD MUN 2012
-- Enjoy gardening and spiritual meditation
 
-### Academic Profile
+### Education
 
 2017
 
@@ -280,7 +327,7 @@ B.Tech, IIT Delhi Both in Electrical, Electronics and Communications Engineering
 
 Minor in Business Management, DMS IIT Delhi
 
-### Recognitions
+### Awards
 
 2017
 
@@ -296,26 +343,12 @@ Batch of ’89 Innovation Award, IIT Delhi
 
 Scholarship for meritorious performance in IIT JEE by HP State Government
 
-### Skills
+- Best New Startup, Rendezvous IIT Delhi
+- Design Innovation Translational Seed Grant, for Study India
 
-- Enterprise Product Leadership
-- AI Product Management
-- Product Strategy & Prioritisation
-- Research & Analytics
-- MVP & Metrics Planning
-- Stakeholder Management
+### Interests
 
-### Technical Expertise
-
-- AI & ML
-- SDLC
-- AWS & Azure
-- SQL & NoSQL Databases
-
-### Languages
-
-- English (Full Professional)
-- Hindi (Native or Bilingual)
+- Gardening and meditation
 
 ---
 

@@ -5,7 +5,7 @@
 ## Profile
 
 - [Homepage](https://spot-anmol.github.io/website/): Anmol Gupta is VP of Product at TestMu AI, building enterprise AI products and the teams behind them. Work, experience, writing and contact.
-- [Resume](https://spot-anmol.github.io/website/pages/resume.html): One-page resume of Anmol Gupta, Vice President of Product Management at TestMu AI, to read online or download as a PDF.
+- [Resume](https://spot-anmol.github.io/website/pages/resume.html): Resume of Anmol Gupta, Vice President of Product Management at TestMu AI. Read it in full, or download the full or one-page PDF.
 - [Awards and appreciations](https://spot-anmol.github.io/website/pages/awards.html): Awards, scholarships and grants received by Anmol Gupta, including research and innovation awards at IIT Delhi.
 
 ## Selected work
@@ -34,4 +34,5 @@
 ## Optional
 
 - [Resume PDF](https://spot-anmol.github.io/website/assets/docs/anmol-gupta-resume.pdf): one-page resume to download
+- [Full resume PDF](https://spot-anmol.github.io/website/assets/docs/anmol-gupta-resume-full.pdf): two-page resume to download
 - [Full text](https://spot-anmol.github.io/website/llms-full.txt): the text of every page in one file

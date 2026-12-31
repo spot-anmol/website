@@ -155,7 +155,7 @@ function check(file, titles) {
 const args = process.argv.slice(2);
 const files = args.length
   ? args.map(f => path.normalize(path.isAbsolute(f) ? path.relative(ROOT, f) : f))
-  : execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard', '*.html', ':!google*.html'], { cwd: ROOT, encoding: 'utf8' })
+  : execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard', '*.html', ':!google*.html', ':!tools'], { cwd: ROOT, encoding: 'utf8' })
     .split('\0').filter(f => f && !PRIVATE.test(f) && existsSync(path.join(ROOT, f)));
 
 const titles = new Map();

@@ -123,6 +123,7 @@ index = [head]
 for name, paths in SECTIONS:
     index.append(f'\n## {name}\n\n' + ''.join(f'- [{pages[p].title}]({pages[p].url}): {pages[p].description}\n' for p in paths))
 index.append(f'\n## Optional\n\n- [Resume PDF]({BASE}assets/docs/anmol-gupta-resume.pdf): one-page resume to download\n'
+             f'- [Full resume PDF]({BASE}assets/docs/anmol-gupta-resume-full.pdf): two-page resume to download\n'
              f'- [Full text]({BASE}llms-full.txt): the text of every page in one file\n')
 (ROOT / 'llms.txt').write_text(''.join(index), encoding='utf8')
 

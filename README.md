@@ -6,7 +6,7 @@
 
 **VP of Product at TestMu AI (formerly LambdaTest). Former founder, IIT Delhi graduate.**
 
-[![Live site](https://img.shields.io/badge/Live_site-visit-b82e55?style=flat-square)](https://spot-anmol.github.io/website/) [![Resume](https://img.shields.io/badge/Resume-one_page-173b45?style=flat-square)](https://spot-anmol.github.io/website/pages/resume.html) [![LinkedIn](https://img.shields.io/badge/LinkedIn-spot--anmol-3f6f7b?style=flat-square)](https://www.linkedin.com/in/spot-anmol/)
+[![Live site](https://img.shields.io/badge/Live_site-visit-b82e55?style=flat-square)](https://spot-anmol.github.io/website/) [![Resume](https://img.shields.io/badge/Resume-PDF-173b45?style=flat-square)](https://spot-anmol.github.io/website/pages/resume.html) [![LinkedIn](https://img.shields.io/badge/LinkedIn-spot--anmol-3f6f7b?style=flat-square)](https://www.linkedin.com/in/spot-anmol/)
 
 ![HTML](https://img.shields.io/badge/HTML-hand--written-3f6f7b?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-no_framework-3f6f7b?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-optional-3f6f7b?style=flat-square&logo=javascript&logoColor=white) ![Build step](https://img.shields.io/badge/Build_step-none-3f6f7b?style=flat-square) ![Hosted on GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-3f6f7b?style=flat-square&logo=githubpages&logoColor=white)
 
@@ -16,15 +16,15 @@
 
 ---
 
-This is the source of my personal site: my work, experience, writing and a one-page resume. The look comes from the hills of Himachal Pradesh, where I grew up. My career runs along the ridgeline, from early ventures to VP of Product.
+This is the source of my personal site: my work, experience, writing and resume. The look comes from the hills of Himachal Pradesh, where I grew up. My career runs along the ridgeline, from early ventures to VP of Product.
 
 ## Look around
 
 | Homepage | Selected work |
 |:---:|:---:|
 | <a href="https://spot-anmol.github.io/website/"><img src=".github/images/home.jpg" alt="Homepage with the headline above layered mountain ridges and career steps on the peaks" width="420"></a> | <a href="https://spot-anmol.github.io/website/selected-work/hyperexecute.html"><img src=".github/images/work.jpg" alt="HyperExecute page with text on the left and an illustration of parallel lanes on the right" width="420"></a> |
-| **One-page resume** | **On a phone** |
-| <a href="https://spot-anmol.github.io/website/pages/resume.html"><img src=".github/images/resume.jpg" alt="Resume page with a blue side column and a PDF download" width="420"></a> | <img src=".github/images/phone.jpg" alt="Three phone screens: the homepage, the KaneAI page and the Today section" width="420"> |
+| **Resume** | **On a phone** |
+| <a href="https://spot-anmol.github.io/website/pages/resume.html"><img src=".github/images/resume.jpg" alt="Resume page with a blue side column and two PDF downloads" width="420"></a> | <img src=".github/images/phone.jpg" alt="Three phone screens: the homepage, the KaneAI page and the Today section" width="420"> |
 
 ## Selected work
 
@@ -59,7 +59,7 @@ Each project has its own page: a short summary for first-time readers, my role, 
 flowchart LR
     A[Edit an HTML page] --> B[Run the checks]
     A --> C[Search files<br>sitemap and llms.txt]
-    A --> D[Resume PDF<br>exactly one page]
+    A --> D[Resume PDFs<br>full and one page]
     B --> E[Push to main]
     C --> E
     D --> E
@@ -68,7 +68,7 @@ flowchart LR
 
 - **Works without JavaScript.** It only adds the phone menu, the moving ridges and sending the contact form without leaving the page.
 - **Fits small screens.** Pages are checked for sideways scrolling from 360 pixels wide.
-- **The PDF comes from the web page.** A script prints the resume page and refuses the result if it is not exactly one page.
+- **The PDF comes from the web page.** A script prints the full resume and a one-page version, and refuses a result with the wrong number of pages.
 - **Readable by search engines and AI tools.** [`sitemap.xml`](https://spot-anmol.github.io/website/sitemap.xml), [`llms.txt`](https://spot-anmol.github.io/website/llms.txt) and [`llms-full.txt`](https://spot-anmol.github.io/website/llms-full.txt) are generated from the pages.
 
 <details>
@@ -84,7 +84,7 @@ flowchart LR
 │   ├── css/           shared styles, plus homepage, resume and project styles
 │   ├── js/            phone menu, moving ridges, contact form
 │   ├── images/        photos and the link preview picture
-│   └── docs/          resume PDF
+│   └── docs/          resume PDFs, full and one page
 ├── tools/             scripts that make the PDF and the search files
 ├── tests/             link, content and layout checks
 └── CLAUDE.md          detailed guide to editing the site
@@ -106,7 +106,7 @@ python3 -m http.server 8000        # then open http://localhost:8000
 |---|---|
 | `node tests/static.mjs` | Checks links, page details and the shared header and footer |
 | `node tests/browser.mjs` | Checks layout and the menu in Chrome |
-| `bash tools/build-resume.sh` | Makes the resume PDF again after an edit |
+| `bash tools/build-resume.sh` | Makes the one-page resume PDF again after an edit; see the script for the full one |
 | `python3 tools/build-search-files.py` | Updates the sitemap and the files for AI tools |
 
 ## Get in touch

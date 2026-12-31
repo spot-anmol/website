@@ -8,7 +8,8 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 |---|---|
 | `index.html` | homepage: ridgeline hero, work, today, experience, testimonials, writing, about, contact |
 | `pages/blog.html` | list of posts |
-| `pages/resume.html` | one-page A4 resume |
+| `pages/resume.html` | full resume, with full and one-page PDF downloads |
+| `tools/resume-one-page.html` | source of the one-page PDF |
 | `pages/awards.html` | linked from About |
 | `selected-work/` | one page for each item under Selected work on the homepage |
 | `posts/` | articles, kebab-case file names |
@@ -17,8 +18,8 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 | `assets/css/work.css` | `selected-work/` pages only: two columns, picture, website button |
 | `assets/js/site.js` | phone menu |
 | `assets/js/home.js` | hero depth and contact form (posts to Formspree) |
-| `assets/docs/` | resume PDF |
-| `tools/build-resume.sh` | makes the resume PDF from its page |
+| `assets/docs/` | resume PDFs, full and one page |
+| `tools/build-resume.sh` | makes the resume PDFs from their pages |
 | `tools/build-search-files.py` | makes `sitemap.xml`, `llms.txt` and `llms-full.txt` from the pages; never edit those three by hand |
 | `google4359710d8abdbc8c.html` | proves site ownership to Google Search Console; never edit or delete |
 | `README.md`, `.github/images/` | GitHub front page and its four screenshots; retake them after a visible redesign |
@@ -56,19 +57,25 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 
 ## Resume
 
-Edit `pages/resume.html` (layout in `resume.css`), then rebuild and commit the PDF:
+There are two versions, both laid out by `resume.css`:
+
+- `pages/resume.html`: the full resume people read online, on two A4 sheets. Its TestMu AI bullets match Experience on the homepage.
+- `tools/resume-one-page.html`: the source of the one-page PDF only. No page links to it.
+
+After an edit, rebuild and commit both PDFs:
 
 ```
-bash tools/build-resume.sh            # optional arguments: input.html output.pdf
+bash tools/build-resume.sh            # one page
+PAGES=2 bash tools/build-resume.sh pages/resume.html assets/docs/anmol-gupta-resume-full.pdf
 ```
 
-It needs Chrome (set `CHROME` if it is not in Applications) and keeps the old PDF unless the new one is exactly one page. If it is too long, shorten the text or lower the `--r-*` values at the top of `resume.css`. Check the phone view too.
+The script needs Chrome (set `CHROME` if it is not in Applications) and keeps the old PDF if the page count is wrong. If a version is too long, shorten the text or lower the `--r-*` values on its `.sheet`. Check the phone view too.
 
 ## Facts that repeat
 
-Change these in every place, then rebuild the PDF:
+Change these in every place, then rebuild the PDFs:
 
-- Homepage and resume: role titles and dates, TestMu AI figures, Timble figures, project figures, degrees.
+- Homepage and both resumes: role titles and dates, TestMu AI figures, Timble figures, project figures, degrees.
 - Within `index.html`: career steps appear on the ridge, in the small-screen list and in Experience.
 - Post titles and blurbs: `index.html` and `pages/blog.html`.
 - Selected work facts: `index.html`, the page in `selected-work/`, and the resume where the item appears.

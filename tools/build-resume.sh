@@ -1,14 +1,16 @@
 #!/bin/bash
 # Makes the resume PDF from its web page, with a local server and a headless Chrome of its own.
 # Usage: bash tools/build-resume.sh [input.html] [output.pdf]
-# Stops, and keeps the old PDF, unless the new one has exactly one page.
-# Defaults: pages/resume.html and assets/docs/anmol-gupta-resume.pdf. The input must be inside this repo.
+# Stops, and keeps the old PDF, unless the new one has exactly one page (set PAGES for another number).
+# Full resume: PAGES=2 bash tools/build-resume.sh pages/resume.html assets/docs/anmol-gupta-resume-full.pdf
+# Defaults: tools/resume-one-page.html and assets/docs/anmol-gupta-resume.pdf. The input must be inside this repo.
 # Set CHROME to use a Chrome binary from another location.
 set -euo pipefail
 
 root=$(cd "$(dirname "$0")/.." && pwd -P)
 chrome=${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}
-input=${1:-$root/pages/resume.html}
+want=${PAGES:-1}
+input=${1:-$root/tools/resume-one-page.html}
 output=${2:-$root/assets/docs/anmol-gupta-resume.pdf}
 fail() { echo "build-resume: $*" >&2; exit 1; }
 
@@ -54,6 +56,6 @@ browser=
 [ -s "$tmp/resume.pdf" ] || fail "Chrome made no PDF: $(cat "$tmp/chrome.log")"
 # Chrome writes one uncompressed "/Type /Page" object per page.
 pages=$(LC_ALL=C grep -aoE '/Type */Page([^s]|$)' "$tmp/resume.pdf" | wc -l | tr -d ' ')
-[ "$pages" -eq 1 ] || fail "the PDF has $pages pages, needs exactly 1; kept the old file. Shorten the content or lower the --r-* sizes"
+[ "$pages" -eq "$want" ] || fail "the PDF has $pages pages, needs exactly $want; kept the old file. Shorten the content or lower the --r-* sizes"
 mv "$tmp/resume.pdf" "$output"
 echo "Wrote $output"
