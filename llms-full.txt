@@ -527,7 +527,7 @@ Source: https://spot-anmol.github.io/website/selected-work/hyperexecute.html
 
 A test orchestration platform that runs large test suites in parallel.
 
-Software teams use automated tests to check that a change has not broken anything. Run one by one, hundreds of tests keep a team waiting. HyperExecute runs them side by side on many cloud computers. It is behind the largest enterprise deal, worth multiple millions, at LambdaTest, now TestMu AI. I grew with it from Senior Product Manager to VP.
+Software teams use automated tests to check that a change broke nothing. Run one by one, they keep a team waiting. HyperExecute runs them side by side on many computers. It is behind the largest enterprise deal, worth multiple millions, at LambdaTest, now TestMu AI. I grew with it from Senior Product Manager to VP.
 
 ### The problem
 
