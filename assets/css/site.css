@@ -168,7 +168,7 @@ body:has(.strip) .top { padding-inline: max(var(--gutter), (100% - 1120px) / 2);
 .certs img { width: 100%; margin-bottom: 12px; border: 1px solid var(--rule); background: #fff; }
 .certs p { margin-top: 4px; line-height: 1.5; }
 
-/* Article body: posts and case studies. */
+/* Article body: posts and selected work. */
 
 .prose { max-width: 68ch; }
 .prose > * + * { margin-top: 1.1em; }

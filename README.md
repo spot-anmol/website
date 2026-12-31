@@ -1,6 +1,6 @@
 # My Website
 
-Anmol Gupta's profile site: experience, case studies, writing and a one-page resume.
+Anmol Gupta's profile site: experience, selected work, writing and a one-page resume.
 
 **Live at:** https://spot-anmol.github.io/website/
 

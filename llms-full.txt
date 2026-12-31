@@ -150,7 +150,7 @@ How PMs get things done without owning the org chart.
 
 May 1, 2021
 
-[All writing and case studies](https://spot-anmol.github.io/website/pages/blog.html)
+[All writing](https://spot-anmol.github.io/website/pages/blog.html)
 
 ### About
 
@@ -229,7 +229,7 @@ One-page resume
 ##### Face Liveness Detection SDKs (UIDAI Aadhaar)
 
 - Designed the SDK architecture that tells a live person from a photo in Aadhaar KYC
-- Supported fraud-proof KYC for telecom operators with a 12M combined user base
+- Supported KYC fraud checks for telecom operators (12M combined user base)
 - Migrated the SDKs from Android to iOS, Windows and Linux
 
 ### Independent Projects
@@ -395,7 +395,7 @@ Source: https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html
 
 ## An AI PM Harness
 
-Case Study · December 2026
+December 2026
 
 How I turned everyday product management into a set of AI skills that do the work, then check it.
 
@@ -690,17 +690,9 @@ The SDKs helped protect KYC from fraud for telecom operators with a combined use
 
 Source: https://spot-anmol.github.io/website/pages/blog.html
 
-## Writing and case studies
+## Writing
 
-Case studies from recent AI work, and shorter notes on product management and building things.
-
-### Case studies
-
-#### [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html)
-
-Scoping, delivery checks, follow-ups and PLG funnel checks, run as AI skills that verify their own work.
-
-Dec 2026
+Short notes on product management, productivity and building things.
 
 ### Notes
 

@@ -95,7 +95,7 @@ class Page(HTMLParser):
 def read(path):
     page = Page(BASE + ('' if path == 'index.html' else path))
     page.feed((ROOT / path).read_text(encoding='utf8'))
-    page.title = re.sub(r'^Case Study · |: selected work by Anmol Gupta$|\s+[—·|-]\s+Anmol Gupta$', '', re.sub(r'\s+[—·|-]\s+Anmol Gupta$', '', page.title.strip()))
+    page.title = re.sub(r': selected work by Anmol Gupta$|\s+[—·|-]\s+Anmol Gupta$', '', re.sub(r'\s+[—·|-]\s+Anmol Gupta$', '', page.title.strip()))
     if path == 'index.html':
         page.title = 'Homepage'
     assert page.canonical == page.url, f'{path}: canonical link should be {page.url}'

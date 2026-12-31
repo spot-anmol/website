@@ -7,7 +7,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 | Path | Role |
 |---|---|
 | `index.html` | homepage: ridgeline hero, work, today, experience, testimonials, writing, about, contact |
-| `pages/blog.html` | list of case studies and notes |
+| `pages/blog.html` | list of posts |
 | `pages/resume.html` | one-page A4 resume |
 | `pages/awards.html`, `pages/certifications.html` | linked from About |
 | `selected-work/` | one page for each item under Selected work on the homepage |
@@ -36,7 +36,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 ## Adding a post
 
 1. Copy a file in `posts/`. Change `<title>` (ends with "Anmol Gupta"), the description (50 to 170 characters), the `og:` tags, `h1`, date and the `.prose` body.
-2. Add an `li` to `pages/blog.html`, newest first.
+2. Save its photo as `assets/images/posts/<post name>.jpg` (about 1080px wide, under 150 KB) with `width` and `height` on the `img`. Add an `li` to `pages/blog.html`, newest first.
 3. Writing in `index.html` shows three posts the owner chose, not the three newest. Change them only if asked.
 
 ## Adding a selected work page
@@ -44,7 +44,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 1. Copy a page in `selected-work/`, such as `kaneai.html`. Change the title (ends with "Anmol Gupta"), the description, the `og:` tags, `h1`, the one-line intro and the `.prose` text: an opening summary of 4 to 5 lines that explains it all to a first-time reader, then details under short headings (250 to 400 words) with bold lead-ins (Problem, What it does, My role, Impact).
 2. Replace the inline `<svg class="art">` and its `aria-label`. Every picture uses a 480 x 400 canvas, flat faceted shapes in the `site.css` colours, light from the upper left, and rhododendron for one thing only. Labels are at least 20 units, so they stay readable on phones. No motion, no logos, no made-up numbers or screenshots.
 3. Point `.visit` at the product's website and name the product in its `aria-label`. If there is no website, delete the whole `.visit` paragraph; the picture then takes the column and stays in view on desktop.
-4. Link the title under Selected work in `index.html`. Only the AI PM Harness is also listed in `pages/blog.html`.
+4. Link the title under Selected work in `index.html`.
 
 ## Photo and social image
 
@@ -68,7 +68,7 @@ Change these in every place, then rebuild the PDF:
 
 - Homepage and resume: role titles and dates, TestMu AI figures, Timble figures, project figures, degrees.
 - Within `index.html`: career steps appear on the ridge, in the small-screen list and in Experience.
-- Post and AI PM Harness titles and blurbs: `index.html` and `pages/blog.html`.
+- Post titles and blurbs: `index.html` and `pages/blog.html`.
 - Selected work facts: `index.html`, the page in `selected-work/`, and the resume where the item appears.
 
 ## Checks, preview, deploy
