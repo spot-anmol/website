@@ -115,7 +115,7 @@ SECTIONS = [
     ('Writing', ['pages/blog.html'] + linked('pages/blog.html', 'posts')),
 ]
 pages = {p: read(p) for _, paths in SECTIONS for p in paths}
-missing = {p.relative_to(ROOT).as_posix() for d in ('.', 'pages', 'posts', 'selected-work') for p in (ROOT / d).glob('*.html')} - set(pages)
+missing = {p.relative_to(ROOT).as_posix() for d in ('.', 'pages', 'posts', 'selected-work') for p in (ROOT / d).glob('*.html') if not p.name.startswith('google')} - set(pages)
 assert not missing, f'pages left out: {missing}'
 
 head = f'# Anmol Gupta\n\n> {pages["index.html"].description}\n'

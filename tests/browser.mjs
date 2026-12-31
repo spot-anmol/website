@@ -267,7 +267,7 @@ export async function run(suites) {
 }
 
 function allPages() {
-  return execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard', '*.html'], { cwd: ROOT, encoding: 'utf8' })
+  return execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard', '*.html', ':!google*.html'], { cwd: ROOT, encoding: 'utf8' })
     .split('\0').filter(f => f && !PRIVATE.test(f) && existsSync(path.join(ROOT, f)));
 }
 
