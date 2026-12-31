@@ -33,10 +33,10 @@ Each project has its own page: a short summary for first-time readers, my role, 
 | Project | What it is |
 |---|---|
 | **AI work at TestMu AI** | |
-| [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html) | AI skills that automate and check product management work |
+| [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html) | A platform that runs large test suites side by side |
 | [KaneAI](https://spot-anmol.github.io/website/selected-work/kaneai.html) | An AI agent that plans, writes and runs software tests from plain language |
 | [TestMu Embody](https://spot-anmol.github.io/website/selected-work/testmu-embody.html) | Cloud browsers, phones and computers for AI agents |
-| [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html) | A platform that runs large test suites side by side |
+| [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html) | AI skills that automate and check product management work |
 | **Work as a Co-Founder** | |
 | [Timble Glance](https://spot-anmol.github.io/website/selected-work/timble-glance.html) | Bank KYC checks, cut from 12 minutes to under 30 seconds |
 | [Timble Paperless Attendance](https://spot-anmol.github.io/website/selected-work/timble-paperless-attendance.html) | A phone app that replaced the paper register |

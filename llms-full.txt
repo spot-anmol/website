@@ -18,9 +18,9 @@ Finding my Everest
 
 #### AI work at TestMu AI
 
-##### [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html)
+##### [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html)
 
-Scoping, delivery checks, follow-ups and PLG funnel checks, run as AI skills that verify their own work.
+The AI test orchestration platform behind LambdaTest’s largest enterprise deal.
 
 ##### [KaneAI](https://spot-anmol.github.io/website/selected-work/kaneai.html)
 
@@ -30,9 +30,9 @@ Lead product for the largest enterprise deal of KaneAI, the AI agent that plans 
 
 Browser infrastructure for AI agents: cloud Chrome on demand for agentic flows, plus real phones, Macs and Linux machines.
 
-##### [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html)
+##### [An AI PM Harness](https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html)
 
-The AI test orchestration platform behind LambdaTest’s largest enterprise deal.
+Scoping, delivery checks, follow-ups and PLG funnel checks, run as AI skills that verify their own work.
 
 #### Work as a Co-Founder
 
@@ -65,7 +65,7 @@ TestMu AI (formerly LambdaTest)
 - Scaled delivery 3.5x in a year, across roadmap initiatives and the features and enhancements customers asked for.
 - Head enterprise adoption and forward deployments, including KaneAI’s largest enterprise deal, and make sure they meet big tech customers’ guidelines.
 - Led browser support in TestMu Embody, which gives AI agents a cloud browser to work in.
-- Built an AI-powered system that runs product operations.
+- Built AI skills that check scope, delivery and release status against the source, with a person approving every message.
 - Drive planning against enterprise revenue targets.
 - Oversee AI capability integration with enterprise-grade reliability standards.
 
@@ -106,9 +106,9 @@ Timble Technologies
 
 Oct 2013 to Oct 2016
 
-#### Co-Founder
+#### Early ventures
 
-Student Eduventures
+Co-Founder, Student Eduventures
 
 - Siren: scaled a tech-enabled ambulance dispatch pilot to 120 ambulances and 30 hospitals across Delhi NCR within 6 months.
 - Study India: built a cloud-based academic resource platform reaching about 5,000 students across 50+ universities.
@@ -139,7 +139,7 @@ Student Eduventures
 
 #### [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html)
 
-Resolving ambiguity across many stakeholders with the OCD framework.
+Organise, communicate, delegate: how to clear up ambiguity across many stakeholders.
 
 May 10, 2021
 
@@ -151,7 +151,7 @@ May 1, 2021
 
 #### [Tips & Tricks Beyond Textbooks](https://spot-anmol.github.io/website/posts/tips-and-tricks-product-management.html)
 
-PM lessons across People, Process and Technology.
+Notes on advice from Microsoft product leader Vishal Anil.
 
 April 29, 2021
 
@@ -396,48 +396,62 @@ Agile Project Management
 
 ---
 
-Source: https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html
+Source: https://spot-anmol.github.io/website/selected-work/hyperexecute.html
 
-## An AI PM Harness
+## HyperExecute
 
-December 2026
+A test orchestration platform that runs large test suites in parallel.
 
-How I turned everyday product management into a set of AI skills that do the work, then check it.
+Software teams use automated tests to check that a change broke nothing. Run one by one, they keep a team waiting. HyperExecute runs them side by side on many computers. It is behind the largest enterprise deal at LambdaTest, now TestMu AI. I grew with it from Senior Product Manager to VP.
 
-Product managers decide what a software team builds, but much of the week goes on chasing dates, updates and numbers. I built a set of AI skills to take on that routine. Each is a written process that an AI agent follows, checking its work against the facts. I use them in my own job, and a person decides what gets sent.
+### My role
 
-### What I built
+I joined LambdaTest in May 2021 as Senior Product Manager. My work on HyperExecute was to understand how small and medium-sized companies run their tests, find the bottlenecks that slow them down, and work out how the product should solve them.
 
-An AI PM harness: one working setup where each recurring process is written down as a skill that an AI agent can run. Each skill sets out its inputs, steps, checks and limits. They share the same trackers, so one skill can hand over to the next.
+These were some of the main ones:
+
+- Tests stuck in a queue. Test splitting shares them across machines, so the whole run finishes sooner.
+- The same set-up, every time. Caching keeps the files a run needs, so they are not downloaded again for each run.
+- Bad news that comes late. Fail fast stops a run early after several failures in a row, so the team can fix the problem sooner.
+
+The official docs list [all the key features of HyperExecute](https://www.testmuai.com/support/docs/key-features-of-hyperexecute/).
+
+I grew with the product. I became Director of Product Management in October 2024 and VP of Product Management in December 2025, leading our enterprise products.
 
 ### The problem
 
-A lot of product work is careful repetition: scoping requests, chasing dates, confirming that “done” means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.
+A full set of tests is called a test suite. As a product grows, its suite grows too, and developers wait longer to learn whether their change is safe.
 
-### What it covers
+A team can split the suite across its own machines, but then it has to look after both the machines and the split.
 
-- Scoping: turns a request and its discussion into a clear scope, with a definition of done, measures of use, a rollout plan, a priority score (RICE) and open questions.
-- Delivery checks: reviews an initiative’s status, owner, dates and linked work, then says whether it is on track, at risk or stuck.
-- Portfolio tracking: repeats that review across all open initiatives, person by person, in priority order.
-- Follow-ups: reads the threads, updates the tracker and drafts a short nudge to whoever owes the next step.
-- Release closure: makes sure finished work has documentation before it is announced.
-- PLG funnels: PLG, or product-led growth, means people find and adopt a product by using it. A funnel counts how many reach each step. The skill checks these in Amplitude, an analytics tool, across product lines, so a drop between steps shows up without anyone opening a dashboard. The clean-up of the tracking data is followed in the same way, because a funnel is only as good as its events.
+### How it works
+
+- The team describes the run in one settings file. The tests it already has stay as they are.
+- HyperExecute starts fresh cloud machines and shares the tests between them.
+- When a machine is free, it picks up the next test.
+- Logs and reports are collected in one place, and the machines are wiped.
+
+Deciding what runs where, in what order and what to retry is called test orchestration.
 
 ### A quick example
 
-Imagine a ticket that says a feature is done. The skill opens the linked work and finds one part still open, then reads the team’s chat and sees a new date. It reports the mismatch with its evidence, and drafts a short message to the owner. I read the draft and decide whether to send it.
+Think of a supermarket with one till open and sixty people in the queue. Open six tills, send each person to the next free one, and the queue clears much sooner. HyperExecute does this with tests.
 
-### How it stays honest
+### Why the set-up matters
 
-The AI checks its work against the source. It compares the ticket with the delivery work and the conversation, and shows evidence for each verdict. Unclear points become open questions, not guesses. Messages are always drafts, and a person decides what gets sent.
+In a traditional test grid, the test runs on one machine and the browser on another, so every command crosses a network. HyperExecute keeps both on the same machine, which removes that wait.
+
+### When tests fail
+
+A failed test does not always mean a broken product. The test itself or the machine may be at fault. HyperExecute reads the logs and suggests the cause. It also points out flaky tests, which pass one time and fail the next. The team can then rerun only the tests that failed.
 
 ### Impact
 
-Routine product operations now run as repeatable processes that can be inspected and improved. Every initiative gets the same checks, gaps show up earlier, and more of my time goes to deciding what to build. A new process becomes a new skill, not a new habit to remember.
+Tests that finish sooner let teams release sooner. Many customers shortened their deployment cycles this way, and in some cases their tests ran up to 70% faster.
 
-### Built with
+HyperExecute is also the platform behind the largest enterprise deal at LambdaTest. LambdaTest became TestMu AI in January 2026.
 
-Claude · custom skills · Jira, Slack and Amplitude through MCP connectors, which let an AI agent use other tools · HTML trackers and reports.
+[View website](https://www.testmuai.com/hyperexecute/)
 
 ---
 
@@ -528,62 +542,48 @@ Embody is not an AI model and does not do the thinking. It works with the agent 
 
 ---
 
-Source: https://spot-anmol.github.io/website/selected-work/hyperexecute.html
+Source: https://spot-anmol.github.io/website/selected-work/ai-pm-harness.html
 
-## HyperExecute
+## An AI PM Harness
 
-A test orchestration platform that runs large test suites in parallel.
+December 2026
 
-Software teams use automated tests to check that a change broke nothing. Run one by one, they keep a team waiting. HyperExecute runs them side by side on many computers. It is behind the largest enterprise deal at LambdaTest, now TestMu AI. I grew with it from Senior Product Manager to VP.
+How I turned everyday product management into a set of AI skills that do the work, then check it.
 
-### My role
+Product managers decide what a software team builds, but much of the week goes on chasing dates, updates and numbers. I built a set of AI skills to take on that routine. Each is a written process that an AI agent follows, checking its work against the facts. I use them in my own job, and a person decides what gets sent.
 
-I joined LambdaTest in May 2021 as Senior Product Manager. My work on HyperExecute was to understand how small and medium-sized companies run their tests, find the bottlenecks that slow them down, and work out how the product should solve them.
+### What I built
 
-These were some of the main ones:
-
-- Tests stuck in a queue. Test splitting shares them across machines, so the whole run finishes sooner.
-- The same set-up, every time. Caching keeps the files a run needs, so they are not downloaded again for each run.
-- Bad news that comes late. Fail fast stops a run early after several failures in a row, so the team can fix the problem sooner.
-
-The official docs list [all the key features of HyperExecute](https://www.testmuai.com/support/docs/key-features-of-hyperexecute/).
-
-I grew with the product. I became Director of Product Management in October 2024 and VP of Product Management in December 2025, leading our enterprise products.
+An AI PM harness: one working setup where each recurring process is written down as a skill that an AI agent can run. Each skill sets out its inputs, steps, checks and limits. They share the same trackers, so one skill can hand over to the next.
 
 ### The problem
 
-A full set of tests is called a test suite. As a product grows, its suite grows too, and developers wait longer to learn whether their change is safe.
+A lot of product work is careful repetition: scoping requests, chasing dates, confirming that “done” means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.
 
-A team can split the suite across its own machines, but then it has to look after both the machines and the split.
+### What it covers
 
-### How it works
-
-- The team describes the run in one settings file. The tests it already has stay as they are.
-- HyperExecute starts fresh cloud machines and shares the tests between them.
-- When a machine is free, it picks up the next test.
-- Logs and reports are collected in one place, and the machines are wiped.
-
-Deciding what runs where, in what order and what to retry is called test orchestration.
+- Scoping: turns a request and its discussion into a clear scope, with a definition of done, measures of use, a rollout plan, a priority score (RICE) and open questions.
+- Delivery checks: reviews an initiative’s status, owner, dates and linked work, then says whether it is on track, at risk or stuck.
+- Portfolio tracking: repeats that review across all open initiatives, person by person, in priority order.
+- Follow-ups: reads the threads, updates the tracker and drafts a short nudge to whoever owes the next step.
+- Release closure: makes sure finished work has documentation before it is announced.
+- PLG funnels: PLG, or product-led growth, means people find and adopt a product by using it. A funnel counts how many reach each step. The skill checks these in Amplitude, an analytics tool, across product lines, so a drop between steps shows up without anyone opening a dashboard. The clean-up of the tracking data is followed in the same way, because a funnel is only as good as its events.
 
 ### A quick example
 
-Think of a supermarket with one till open and sixty people in the queue. Open six tills, send each person to the next free one, and the queue clears much sooner. HyperExecute does this with tests.
+Imagine a ticket that says a feature is done. The skill opens the linked work and finds one part still open, then reads the team’s chat and sees a new date. It reports the mismatch with its evidence, and drafts a short message to the owner. I read the draft and decide whether to send it.
 
-### Why the set-up matters
+### How it stays honest
 
-In a traditional test grid, the test runs on one machine and the browser on another, so every command crosses a network. HyperExecute keeps both on the same machine, which removes that wait.
-
-### When tests fail
-
-A failed test does not always mean a broken product. The test itself or the machine may be at fault. HyperExecute reads the logs and suggests the cause. It also points out flaky tests, which pass one time and fail the next. The team can then rerun only the tests that failed.
+The AI checks its work against the source. It compares the ticket with the delivery work and the conversation, and shows evidence for each verdict. Unclear points become open questions, not guesses. Messages are always drafts, and a person decides what gets sent.
 
 ### Impact
 
-Tests that finish sooner let teams release sooner. Many customers shortened their deployment cycles this way, and in some cases their tests ran up to 70% faster.
+Routine product operations now run as repeatable processes that can be inspected and improved. Every initiative gets the same checks, gaps show up earlier, and more of my time goes to deciding what to build. A new process becomes a new skill, not a new habit to remember.
 
-HyperExecute is also the platform behind the largest enterprise deal at LambdaTest. LambdaTest became TestMu AI in January 2026.
+### Built with
 
-[View website](https://www.testmuai.com/hyperexecute/)
+Claude · custom skills · Jira, Slack and Amplitude through MCP connectors, which let an AI agent use other tools · HTML trackers and reports.
 
 ---
 
@@ -678,11 +678,11 @@ Source: https://spot-anmol.github.io/website/selected-work/face-liveness-sdks.ht
 
 Telling a live person from a photo during Aadhaar KYC.
 
-Phone companies in India have used Aadhaar, a 12-digit identity number, to check who is buying a SIM card. A face check helps, but a printed photo could fool it. I designed the architecture of software that tells a live person from a photo, for telecom operators with a combined user base of 12M.
+Phone companies in India have used Aadhaar, a 12-digit identity number, to check who is buying a SIM card. A face check helps, but a printed photo could fool it. I designed the architecture of software that tells a live person from a photo. Timble built it for UIDAI, the authority behind Aadhaar.
 
 ### My role
 
-I did this work as Co-Founder and CTO of Timble Technologies. I designed the architecture of the software kits (SDKs), which means how the parts fit together. They started on Android. I then led their move to iOS, Windows and Linux, so the same check could be used on more kinds of device.
+UIDAI was the client, and Timble Technologies built the software as its vendor. I was Co-Founder and CTO. I designed the architecture of the software kits (SDKs), which means how the parts fit together. They started on Android. I then led their move to iOS, Windows and Linux, so the same check could be used on more kinds of device.
 
 ### What the words mean
 
@@ -721,7 +721,7 @@ Short notes on product management, productivity and building things.
 
 #### [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html)
 
-Resolving ambiguity across many stakeholders with the OCD framework.
+Organise, communicate, delegate: how to clear up ambiguity across many stakeholders.
 
 May 10, 2021
 
@@ -733,7 +733,7 @@ May 1, 2021
 
 #### [Tips & Tricks Beyond Textbooks](https://spot-anmol.github.io/website/posts/tips-and-tricks-product-management.html)
 
-PM lessons across People, Process and Technology.
+Notes on advice from Microsoft product leader Vishal Anil.
 
 April 29, 2021
 
@@ -781,7 +781,7 @@ Source: https://spot-anmol.github.io/website/posts/remote-product-management.htm
 
 May 10, 2021
 
-What makes the PM job difficult? Dealing with and resolving the ambiguity for all stakeholders. Follow the OCD Framework: Organise ⇒ Communicate ⇔ Delegate.
+What makes the PM job difficult? Dealing with and resolving the ambiguity for all stakeholders. Follow three steps: Organise ⇒ Communicate ⇔ Delegate.
 
 Multiple stakeholders of the PM are: Analysts, Finance, Operations, Customers, Executives, Legal, Tax, Public Policy. Resolving ambiguity comes under Organise, and managing and convincing stakeholders and their expectations comes under Communicate and Delegate.
 
