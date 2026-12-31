@@ -527,7 +527,7 @@ Source: https://spot-anmol.github.io/website/selected-work/hyperexecute.html
 
 A test orchestration platform that runs large test suites in parallel.
 
-Software teams use automated tests to check that a change has not broken anything. Run one by one, hundreds of tests keep a team waiting. HyperExecute runs them side by side on many cloud computers. It is behind the largest enterprise deal, worth multiple millions, at LambdaTest (now TestMu AI), where I work.
+Software teams use automated tests to check that a change has not broken anything. Run one by one, hundreds of tests keep a team waiting. HyperExecute runs them side by side on many cloud computers. It is behind the largest enterprise deal, worth multiple millions, at LambdaTest, now TestMu AI. I grew with it from Senior Product Manager to VP.
 
 ### The problem
 
@@ -556,9 +556,15 @@ In a traditional test grid, the test runs on one machine and the browser on anot
 
 A failed test does not always mean a broken product. The test itself or the machine may be at fault. HyperExecute reads the logs and suggests the cause. It also points out flaky tests, which pass one time and fail the next. The team can then rerun only the tests that failed.
 
-### Impact and my role
+### My role
 
-HyperExecute is the platform behind LambdaTest’s largest enterprise deal, worth multiple millions. LambdaTest became TestMu AI in January 2026, and I am its VP of Product Management.
+I joined LambdaTest in May 2021 as Senior Product Manager. My work on HyperExecute was to understand how small and medium-sized companies run their tests, find the bottlenecks that slow them down, and work out how the product should solve them.
+
+I grew with the product. I became Director of Product Management in October 2024 and VP of Product Management in December 2025, leading our enterprise products.
+
+### Impact
+
+HyperExecute is the platform behind the largest enterprise deal at LambdaTest, worth multiple millions. LambdaTest became TestMu AI in January 2026.
 
 [View website](https://www.testmuai.com/hyperexecute/)
 
