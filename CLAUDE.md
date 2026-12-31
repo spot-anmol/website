@@ -42,7 +42,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 
 ## Adding a selected work page
 
-1. Copy a page in `selected-work/`, such as `kaneai.html`. Change the title (ends with "Anmol Gupta"), the description, the `og:` tags, `h1`, the one-line intro and the `.prose` text: an opening summary of 4 to 5 lines that explains it all to a first-time reader, then details under short headings (250 to 400 words) with bold lead-ins (Problem, What it does, My role, Impact).
+1. Copy a page in `selected-work/`, such as `kaneai.html`. Change the title (ends with "Anmol Gupta"), the description, the `og:` tags, `h1`, the one-line intro and the `.prose` text: an opening summary of 4 to 5 lines that explains it all to a first-time reader, then details under short headings (250 to 400 words) with bold lead-ins (My role straight after the summary, then Problem, What it does, Impact).
 2. Replace the inline `<svg class="art">` and its `aria-label`. Every picture uses a 480 x 400 canvas, flat faceted shapes in the `site.css` colours, light from the upper left, and rhododendron for one thing only. Labels are at least 20 units, so they stay readable on phones. No motion, no logos, no made-up numbers or screenshots.
 3. Point `.visit` at the product's website and name the product in its `aria-label`. If there is no website, delete the whole `.visit` paragraph; the picture then takes the column and stays in view on desktop.
 4. Link the title under Selected work in `index.html`.

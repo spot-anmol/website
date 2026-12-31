@@ -8,7 +8,7 @@ Source: https://spot-anmol.github.io/website/
 
 ## I build enterprise AI products and the teams behind them.
 
-VP of Product at TestMu AI. Former founder, IIT Delhi graduate.
+VP of Product at TestMu AI (formerly LambdaTest). Former founder, IIT Delhi graduate.
 
 [View one-page resume](https://spot-anmol.github.io/website/pages/resume.html)
 
@@ -32,7 +32,7 @@ Browser infrastructure for AI agents: cloud Chrome on demand for agentic flows, 
 
 ##### [HyperExecute](https://spot-anmol.github.io/website/selected-work/hyperexecute.html)
 
-The AI test orchestration platform behind LambdaTest’s largest enterprise deal, worth multiple millions.
+The AI test orchestration platform behind LambdaTest’s largest enterprise deal.
 
 #### Work as a Co-Founder
 
@@ -50,7 +50,7 @@ Face checks for Aadhaar KYC at telecom operators with a combined user base of 12
 
 ### Today
 
-I lead a 30-member product organisation at TestMu AI. Delivery has scaled 3.5x in a year, and the product lines I lead contribute $7M+ in revenue.
+I lead about 50 people at TestMu AI, and product lines for enterprise customers. In a year, we scaled delivery 3.5x, across our own roadmap and the features customers asked for.
 
 ### Experience
 
@@ -58,21 +58,22 @@ Dec 2025 to now
 
 #### Vice President of Product Management
 
-TestMu AI
+TestMu AI (formerly LambdaTest)
 
 - Own product strategy for the enterprise AI-native platform.
-- Built and lead a 30-member cross-functional product organisation.
-- Scaled delivery 3.5x in a year.
-- Started the company's AI-native product lines.
+- Lead a team of about 50, including product managers, engineering managers and support, with five direct reports.
+- Scaled delivery 3.5x in a year, across roadmap initiatives and the features and enhancements customers asked for.
+- Head enterprise adoption and forward deployments, including KaneAI’s largest enterprise deal, and make sure they meet big tech customers’ guidelines.
+- Led browser support in TestMu Embody, which gives AI agents a cloud browser to work in.
 - Built an AI-powered system that runs product operations.
-- Drive planning against enterprise revenue targets; lead product lines contributing $7M+.
+- Drive planning against enterprise revenue targets.
 - Oversee AI capability integration with enterprise-grade reliability standards.
 
 Oct 2024 to Dec 2025
 
 #### Director of Product Management
 
-LambdaTest
+TestMu AI (formerly LambdaTest)
 
 - Led platform strategy across enterprise testing infrastructure.
 - Established roadmap governance and prioritisation frameworks.
@@ -82,9 +83,11 @@ May 2021 to Oct 2024
 
 #### Senior Product Manager
 
-LambdaTest
+TestMu AI (formerly LambdaTest)
 
 - Led development of the Unified Test Execution Cloud Platform.
+- Studied how small and medium-sized companies run tests; shaped HyperExecute’s test splitting, caching and fail-fast features.
+- Introduced AI features in HyperExecute, such as AI root cause analysis, which began the company’s shift to AI.
 - Owned end-to-end delivery across automation, infrastructure and performance.
 - Drove cross-functional execution and mentored Associate PMs.
 
@@ -401,13 +404,13 @@ How I turned everyday product management into a set of AI skills that do the wor
 
 Product managers decide what a software team builds, but much of the week goes on chasing dates, updates and numbers. I built a set of AI skills to take on that routine. Each is a written process that an AI agent follows, checking its work against the facts. I use them in my own job, and a person decides what gets sent.
 
-### The problem
-
-A lot of product work is careful repetition: scoping requests, chasing dates, confirming that “done” means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.
-
 ### What I built
 
 An AI PM harness: one working setup where each recurring process is written down as a skill that an AI agent can run. Each skill sets out its inputs, steps, checks and limits. They share the same trackers, so one skill can hand over to the next.
+
+### The problem
+
+A lot of product work is careful repetition: scoping requests, chasing dates, confirming that “done” means done, reading the same funnels. The facts are spread across tickets, chat threads and analytics, and they often disagree. Done by hand, quality depends on who has time that day.
 
 ### What it covers
 
@@ -444,6 +447,10 @@ An AI agent that plans, writes and runs software tests from plain language.
 
 Before a company releases a website or app, someone has to check that it still works. KaneAI is an AI agent: software that takes an instruction and carries it out. Software teams describe a check in everyday words, and KaneAI runs it, with no code to write. I lead product for KaneAI’s largest enterprise deal.
 
+### My role
+
+I lead product for KaneAI’s largest enterprise deal. I am VP of Product Management at TestMu AI, which was called LambdaTest until January 2026.
+
 ### The problem
 
 Any change to a website or app can break something that worked yesterday. Teams guard against this with tests, which are small checks such as “can a customer still log in?”
@@ -469,10 +476,6 @@ Suppose the Add button is later moved. KaneAI goes back to the original instruct
 
 People do. You can pause a run, correct a step and hand control back. You can also decide what a failed step means: stop the test, carry on or skip it.
 
-### My role
-
-I lead product for KaneAI’s largest enterprise deal. I am VP of Product Management at TestMu AI, which was called LambdaTest until January 2026.
-
 [View website](https://www.testmuai.com/kane-ai/)
 
 ---
@@ -483,7 +486,13 @@ Source: https://spot-anmol.github.io/website/selected-work/testmu-embody.html
 
 Browser infrastructure for AI agents and agentic flows.
 
-AI agents are programs that carry out tasks, such as checking a website. They need somewhere to work that is not your own computer. TestMu Embody lends a developer’s agent a web browser, a phone or a computer, then wipes it clean. It is part of the product line I work on at TestMu AI.
+AI agents are programs that carry out tasks, such as checking a website. They need somewhere to work that is not your own computer. TestMu Embody lends a developer’s agent a web browser, a phone or a computer, then wipes it clean. I led its browser support at TestMu AI.
+
+### My role
+
+I led the support for browsers in Embody, as VP of Product Management at TestMu AI. My team worked out the technical side.
+
+I recommended offering it as an npx package. npx is a common developer tool that runs a program with one command, so it is easier to get an AI agent started.
 
 ### The problem
 
@@ -513,10 +522,6 @@ Imagine a small online shop with a new version of its site, not yet public. The 
 
 Embody is not an AI model and does not do the thinking. It works with the agent a team already has, and gives it a place to act.
 
-### My role
-
-Embody is part of the TestMu AI product line I work on as VP of Product Management.
-
 [View website](https://www.testmuai.com/embody/)
 
 ---
@@ -527,7 +532,21 @@ Source: https://spot-anmol.github.io/website/selected-work/hyperexecute.html
 
 A test orchestration platform that runs large test suites in parallel.
 
-Software teams use automated tests to check that a change broke nothing. Run one by one, they keep a team waiting. HyperExecute runs them side by side on many computers. It is behind the largest enterprise deal, worth multiple millions, at LambdaTest, now TestMu AI. I grew with it from Senior Product Manager to VP.
+Software teams use automated tests to check that a change broke nothing. Run one by one, they keep a team waiting. HyperExecute runs them side by side on many computers. It is behind the largest enterprise deal at LambdaTest, now TestMu AI. I grew with it from Senior Product Manager to VP.
+
+### My role
+
+I joined LambdaTest in May 2021 as Senior Product Manager. My work on HyperExecute was to understand how small and medium-sized companies run their tests, find the bottlenecks that slow them down, and work out how the product should solve them.
+
+These were some of the main ones:
+
+- Tests stuck in a queue. Test splitting shares them across machines, so the whole run finishes sooner.
+- The same set-up, every time. Caching keeps the files a run needs, so they are not downloaded again for each run.
+- Bad news that comes late. Fail fast stops a run early after several failures in a row, so the team can fix the problem sooner.
+
+The official docs list [all the key features of HyperExecute](https://www.testmuai.com/support/docs/key-features-of-hyperexecute/).
+
+I grew with the product. I became Director of Product Management in October 2024 and VP of Product Management in December 2025, leading our enterprise products.
 
 ### The problem
 
@@ -556,23 +575,11 @@ In a traditional test grid, the test runs on one machine and the browser on anot
 
 A failed test does not always mean a broken product. The test itself or the machine may be at fault. HyperExecute reads the logs and suggests the cause. It also points out flaky tests, which pass one time and fail the next. The team can then rerun only the tests that failed.
 
-### My role
-
-I joined LambdaTest in May 2021 as Senior Product Manager. My work on HyperExecute was to understand how small and medium-sized companies run their tests, find the bottlenecks that slow them down, and work out how the product should solve them.
-
-These were some of the main ones:
-
-- Tests stuck in a queue. Test splitting shares them across machines, so the whole run finishes sooner.
-- The same set-up, every time. Caching keeps the files a run needs, so they are not downloaded again for each run.
-- Bad news that comes late. Fail fast stops a run early after several failures in a row, so the team can fix the problem sooner.
-
-The official docs list [all the key features of HyperExecute](https://www.testmuai.com/support/docs/key-features-of-hyperexecute/).
-
-I grew with the product. I became Director of Product Management in October 2024 and VP of Product Management in December 2025, leading our enterprise products.
-
 ### Impact
 
-HyperExecute is the platform behind the largest enterprise deal at LambdaTest, worth multiple millions. LambdaTest became TestMu AI in January 2026.
+Tests that finish sooner let teams release sooner. Many customers shortened their deployment cycles this way, and in some cases their tests ran up to 70% faster.
+
+HyperExecute is also the platform behind the largest enterprise deal at LambdaTest. LambdaTest became TestMu AI in January 2026.
 
 [View website](https://www.testmuai.com/hyperexecute/)
 
@@ -585,6 +592,10 @@ Source: https://spot-anmol.github.io/website/selected-work/timble-glance.html
 Bank KYC checks, cut from 12 minutes to under 30 seconds.
 
 Before a bank accepts a customer, it has to check who they are. This is known as KYC, short for Know Your Customer. Timble Glance let banks run those checks in one go, which cut the time from 12 minutes to under 30 seconds. My team built it while I was Co‑Founder and CTO of Timble.
+
+### My role
+
+I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. We were bootstrapped, which means we grew without outside investors. I built the engineering and product systems from the ground up and grew the team from 5 to 40.
 
 ### The problem
 
@@ -611,10 +622,6 @@ Speed is only useful if the answer can be trusted. Documents come in different l
 - Verification went from 12 minutes to under 30 seconds.
 - The platform processed 600K+ customer applications within 5 months of launch.
 
-### My role
-
-I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. We were bootstrapped, which means we grew without outside investors. I built the engineering and product systems from the ground up and grew the team from 5 to 40.
-
 Timble has carried on since I left, so its website describes a newer and wider set of products.
 
 [View website](https://timble.ai)
@@ -628,6 +635,10 @@ Source: https://spot-anmol.github.io/website/selected-work/timble-paperless-atte
 Attendance for institutions, without the paper register.
 
 Timble Paperless Attendance replaced the paper register with a phone app. Students marked themselves present in class, and the app took a selfie to help confirm who they were. The aim was to leave more time for teaching. It reached 4K+ daily active users. I was Co-Founder and CTO of Timble, the company behind it.
+
+### My role
+
+I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. I built its engineering and product systems from the ground up, and co-led this product as it scaled.
 
 ### The problem
 
@@ -655,10 +666,6 @@ We later extended the product for Ford India dealerships. Staff marked their att
 - 4K+ daily active users.
 - 86% less time spent taking attendance.
 
-### My role
-
-I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. I built its engineering and product systems from the ground up, and co-led this product as it scaled.
-
 [View website](https://timble.co.in)
 
 ---
@@ -670,6 +677,10 @@ Source: https://spot-anmol.github.io/website/selected-work/face-liveness-sdks.ht
 Telling a live person from a photo during Aadhaar KYC.
 
 Phone companies in India have used Aadhaar, a 12-digit identity number, to check who is buying a SIM card. A face check helps, but a printed photo could fool it. I designed the architecture of software that tells a live person from a photo, for telecom operators with a combined user base of 12M.
+
+### My role
+
+I did this work as Co-Founder and CTO of Timble Technologies. I designed the architecture of the software kits (SDKs), which means how the parts fit together. They started on Android. I then led their move to iOS, Windows and Linux, so the same check could be used on more kinds of device.
 
 ### What the words mean
 
@@ -692,13 +703,9 @@ Imagine Ravi, who wants a SIM card in someone else’s name. He holds a printed 
 
 To a camera, a good photo looks a lot like a face. Published research describes several clues that can separate them: a photo is flat, its surface has a different texture, and it does not blink. These are general methods, not a description of how our SDKs worked.
 
-### What I did
+### Results
 
-I designed the architecture of the SDKs, which means how the parts fit together. They started on Android. I then led their move to iOS, Windows and Linux, so the same check could be used on more kinds of device.
-
-### Results and my role
-
-The SDKs helped protect KYC from fraud for telecom operators with a combined user base of 12M. I did this work as Co-Founder and CTO of Timble Technologies.
+The SDKs helped protect KYC from fraud for telecom operators with a combined user base of 12M.
 
 ---
 
