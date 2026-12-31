@@ -77,7 +77,7 @@ flowchart LR
 ```
 .
 ├── index.html         homepage
-├── pages/             writing list, resume, awards, certifications
+├── pages/             writing list, resume, awards
 ├── selected-work/     one page for each project
 ├── posts/             articles
 ├── assets/

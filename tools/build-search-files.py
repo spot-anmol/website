@@ -110,7 +110,7 @@ def linked(path, folder):
 
 
 SECTIONS = [
-    ('Profile', ['index.html', 'pages/resume.html', 'pages/awards.html', 'pages/certifications.html']),
+    ('Profile', ['index.html', 'pages/resume.html', 'pages/awards.html']),
     ('Selected work', linked('index.html', 'selected-work')),
     ('Writing', ['pages/blog.html'] + linked('pages/blog.html', 'posts')),
 ]

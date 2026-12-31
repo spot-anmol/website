@@ -160,14 +160,6 @@ body:has(.strip) .top { padding-inline: max(var(--gutter), (100% - 1120px) / 2);
   .entries time { text-align: right; }
 }
 
-/* Certificates: picture, course name, subtitle. */
-
-.certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 36px 32px; margin: 18px 0 0; padding: 0; list-style: none; }
-.certs a { display: block; text-decoration: none; }
-.certs a:hover h3 { text-decoration: underline; }
-.certs img { width: 100%; margin-bottom: 12px; border: 1px solid var(--rule); background: #fff; }
-.certs p { margin-top: 4px; line-height: 1.5; }
-
 /* Article body: posts and selected work. */
 
 .prose { max-width: 68ch; }

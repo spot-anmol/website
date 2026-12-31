@@ -9,7 +9,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 | `index.html` | homepage: ridgeline hero, work, today, experience, testimonials, writing, about, contact |
 | `pages/blog.html` | list of posts |
 | `pages/resume.html` | one-page A4 resume |
-| `pages/awards.html`, `pages/certifications.html` | linked from About |
+| `pages/awards.html` | linked from About |
 | `selected-work/` | one page for each item under Selected work on the homepage |
 | `posts/` | articles, kebab-case file names |
 | `assets/css/site.css` | colour tokens, type, header, footer, lists, article body; used by every page |
