@@ -17,7 +17,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 | `assets/css/work.css` | `selected-work/` pages only: two columns, picture, website button |
 | `assets/js/site.js` | phone menu |
 | `assets/js/home.js` | hero depth and contact form (posts to Formspree) |
-| `assets/docs/` | resume PDF and the PDFs embedded by two posts |
+| `assets/docs/` | resume PDF |
 | `tools/build-resume.sh` | makes the resume PDF from its page |
 | `tools/build-search-files.py` | makes `sitemap.xml`, `llms.txt` and `llms-full.txt` from the pages; never edit those three by hand |
 | `tests/` | link, fact and layout checks |

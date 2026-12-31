@@ -22,9 +22,7 @@
 ## Writing
 
 - [Writing](https://spot-anmol.github.io/website/pages/blog.html): Notes on product management, productivity and building things, by Anmol Gupta.
-- [Product Development: A PM Perspective](https://spot-anmol.github.io/website/posts/product-development-a-pm-perspective.html): Product development from a product manager's perspective — a slide deck.
 - [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html): The OCD framework for remote product management — Organise, Communicate, Delegate — and how to resolve ambiguity across many stakeholders.
-- [Creating Irresistible Products](https://spot-anmol.github.io/website/posts/creating-irresistible-products.html): Notes on creating irresistible products — a slide deck.
 - [Influencing Without Authority](https://spot-anmol.github.io/website/posts/influencing-without-authority.html): PMs don't have authority over people the way a CEO does — here's how to get things done anyway: build relationships, align incentives, escalate, and be creative.
 - [Tips & Tricks Beyond Textbooks](https://spot-anmol.github.io/website/posts/tips-and-tricks-product-management.html): Product management tips beyond the textbooks, shared by Microsoft product leader Vishal Anil — across People, Process and Technology.
 - [Do You Want This Too? Part 1](https://spot-anmol.github.io/website/posts/do-you-want-this-too-part-1.html): A few chat-app feature ideas — group-specific locks, preserving message order on forward, reordering photos, and forwarding photo captions.

@@ -42,7 +42,7 @@ Bank KYC checks cut from 12 minutes to under 30 seconds. 600K+ applications proc
 
 ##### [Timble Paperless Attendance](https://spot-anmol.github.io/website/selected-work/timble-paperless-attendance.html)
 
-4K+ daily active users and 80%+ better operational efficiency. Extended with e‑training for Ford India.
+4K+ daily active users and 86% less time spent taking attendance. Extended with e‑training for Ford India.
 
 ##### [Face Liveness SDKs for UIDAI Aadhaar](https://spot-anmol.github.io/website/selected-work/face-liveness-sdks.html)
 
@@ -97,7 +97,7 @@ Timble Technologies
 - Co-founded and scaled a bootstrapped AI-driven SaaS company across fintech and institutional platforms.
 - Grew the team from 5 to 40; built engineering and product systems from the ground up.
 - Launched an AI-based KYC automation platform ([timble.ai](https://timble.ai)), processing 600K+ applications within 5 months and cutting verification from 12 minutes to under 30 seconds.
-- Scaled an institutional SaaS deployment ([timble.co.in](https://timble.co.in)) to 4K+ daily active users, improving operational efficiency by 80%+.
+- Scaled an institutional SaaS deployment ([timble.co.in](https://timble.co.in)) to 4K+ daily active users, cutting time spent taking attendance by 86%.
 
 Oct 2013 to Oct 2016
 
@@ -132,12 +132,6 @@ Student Eduventures
 
 ### Writing
 
-#### [Product Development: A PM Perspective](https://spot-anmol.github.io/website/posts/product-development-a-pm-perspective.html)
-
-A deck on how products get built, seen through a product manager's lens.
-
-May 15, 2021
-
 #### [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html)
 
 Resolving ambiguity across many stakeholders with the OCD framework.
@@ -149,6 +143,12 @@ May 10, 2021
 How PMs get things done without owning the org chart.
 
 May 1, 2021
+
+#### [Tips & Tricks Beyond Textbooks](https://spot-anmol.github.io/website/posts/tips-and-tricks-product-management.html)
+
+PM lessons across People, Process and Technology.
+
+April 29, 2021
 
 [All writing](https://spot-anmol.github.io/website/pages/blog.html)
 
@@ -223,7 +223,7 @@ One-page resume
 ##### [Timble Paperless Attendance](https://timble.co.in)
 
 - Scaled an institutional SaaS deployment to 4K+ daily active users
-- Improved operational efficiency by 80%+
+- Cut time spent taking attendance by 86%
 - Extended the product with e-training for Ford India dealerships
 
 ##### Face Liveness Detection SDKs (UIDAI Aadhaar)
@@ -639,7 +639,7 @@ We later extended the product for Ford India dealerships. Staff marked their att
 ### Results
 
 - 4K+ daily active users.
-- 80%+ better operational efficiency.
+- 86% less time spent taking attendance.
 
 ### My role
 
@@ -696,23 +696,11 @@ Short notes on product management, productivity and building things.
 
 ### Notes
 
-#### [Product Development: A PM Perspective](https://spot-anmol.github.io/website/posts/product-development-a-pm-perspective.html)
-
-A deck on how products get built, seen through a product manager's lens.
-
-May 15, 2021
-
 #### [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html)
 
 Resolving ambiguity across many stakeholders with the OCD framework.
 
 May 10, 2021
-
-#### [Creating Irresistible Products](https://spot-anmol.github.io/website/posts/creating-irresistible-products.html)
-
-A deck on what makes a product impossible to put down.
-
-May 5, 2021
 
 #### [Influencing Without Authority](https://spot-anmol.github.io/website/posts/influencing-without-authority.html)
 
@@ -764,16 +752,6 @@ July 10, 2020
 
 ---
 
-Source: https://spot-anmol.github.io/website/posts/product-development-a-pm-perspective.html
-
-## Product Development: A PM Perspective
-
-May 15, 2021
-
-A deck on product development from a product manager's perspective.
-
----
-
 Source: https://spot-anmol.github.io/website/posts/remote-product-management.html
 
 ## Remote Product Management
@@ -817,16 +795,6 @@ Multiple stakeholders of the PM are: Analysts, Finance, Operations, Customers, E
 - Delegating effectively and communicating continuously
 
 #product management
-
----
-
-Source: https://spot-anmol.github.io/website/posts/creating-irresistible-products.html
-
-## Creating Irresistible Products
-
-May 5, 2021
-
-Want to create irresistible products? See this deck.
 
 ---
 
