@@ -101,7 +101,7 @@ Mar 2017 to Apr 2021
 
 Timble Technologies
 
-- Co-founded and scaled a bootstrapped AI-driven SaaS company across fintech and institutional platforms.
+- Co-founded Timble and led its technology as CTO, scaling a bootstrapped AI-driven SaaS company across fintech and institutional platforms.
 - Grew the team from 5 to 40; built engineering and product systems from the ground up.
 - Launched an AI-based KYC automation platform ([timble.ai](https://timble.ai)), processing 600K+ applications within 5 months and cutting verification from 12 minutes to under 30 seconds.
 - Scaled an institutional SaaS deployment ([timble.co.in](https://timble.co.in)) to 4K+ daily active users, cutting time spent taking attendance by 86%.
