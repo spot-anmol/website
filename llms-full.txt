@@ -76,8 +76,11 @@ Oct 2024 to Dec 2025
 TestMu AI (formerly LambdaTest)
 
 - Led platform strategy across enterprise testing infrastructure.
-- Established roadmap governance and prioritisation frameworks.
-- Strengthened alignment across Product, Engineering and GTM; partnered on packaging and enterprise deal support.
+- Brought three teams onto one roadmap and one way of setting priorities, so customer requests were answered in under 1.5 weeks instead of 5.
+- Led product for HyperExecute’s largest enterprise deal, from requirements to rollout.
+- Got HyperExecute through security and compliance reviews at large technology companies.
+- Introduced AI features in HyperExecute, such as AI root cause analysis.
+- Worked with Engineering and GTM teams on packaging and enterprise deals.
 
 May 2021 to Oct 2024
 
@@ -87,7 +90,6 @@ TestMu AI (formerly LambdaTest)
 
 - Led development of the Unified Test Execution Cloud Platform.
 - Studied how small and medium-sized companies run tests; shaped HyperExecute’s test splitting, caching and fail-fast features.
-- Introduced AI features in HyperExecute, such as AI root cause analysis, which began the company’s shift to AI.
 - Owned end-to-end delivery across automation, infrastructure and performance.
 - Drove cross-functional execution and mentored Associate PMs.
 
@@ -187,7 +189,7 @@ One-page resume
 ### Summary
 
 - 9+ years in technology and product leadership, from founder to VP
-- Lead a 30-member cross-functional product organisation
+- Lead a team of about 50 people
 - Strong technical & business expertise
 
 ### Experience
@@ -195,9 +197,9 @@ One-page resume
 #### Vice President of Product Management : TestMu AI Dec 2025 - Present
 
 - Own product strategy for the enterprise AI-native platform; oversee AI capability integration with enterprise-grade reliability standards
-- Built and lead a 30-member cross-functional product organisation
-- Plan against enterprise revenue targets; lead product lines contributing $7M+
-- Started the company’s AI-native product lines; scaled delivery 3.5x in a year
+- Lead a cross-functional team of about 50, with five direct reports
+- Head enterprise adoption and forward deployments; plan to revenue targets
+- Scaled delivery 3.5x in a year, across roadmap and customer requests
 - Built an AI-powered system that runs product operations
 
 #### Director of Product Management : LambdaTest Oct 2024 - Dec 2025
