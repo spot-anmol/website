@@ -62,6 +62,7 @@ TestMu AI (formerly LambdaTest)
 
 - Own product strategy for the enterprise AI-native platform.
 - Lead a team of about 50, including product managers, engineering managers and support, with five direct reports.
+- Work directly with engineering managers and product engineers in a flat structure.
 - Scaled delivery 3.5x in a year, across roadmap initiatives and the features and enhancements customers asked for.
 - Head enterprise adoption and forward deployments, including KaneAI’s largest enterprise deal, and make sure they meet big tech customers’ guidelines.
 - Led browser support in TestMu Embody, which gives AI agents a cloud browser to work in.
@@ -81,6 +82,7 @@ TestMu AI (formerly LambdaTest)
 - Got HyperExecute through security and compliance reviews at large technology companies.
 - Introduced AI features in HyperExecute, such as AI root cause analysis.
 - Worked with Engineering and GTM teams on packaging and enterprise deals.
+- Mentored two Associate PMs.
 
 May 2021 to Oct 2024
 
@@ -91,7 +93,7 @@ TestMu AI (formerly LambdaTest)
 - Led development of the Unified Test Execution Cloud Platform.
 - Studied how small and medium-sized companies run tests; shaped HyperExecute’s test splitting, caching and fail-fast features.
 - Owned end-to-end delivery across automation, infrastructure and performance.
-- Drove cross-functional execution and mentored Associate PMs.
+- Drove cross-functional execution and mentored an Associate PM.
 
 Mar 2017 to Apr 2021
 
