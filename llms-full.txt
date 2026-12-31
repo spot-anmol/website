@@ -560,6 +560,14 @@ A failed test does not always mean a broken product. The test itself or the mach
 
 I joined LambdaTest in May 2021 as Senior Product Manager. My work on HyperExecute was to understand how small and medium-sized companies run their tests, find the bottlenecks that slow them down, and work out how the product should solve them.
 
+These were some of the main ones:
+
+- Tests stuck in a queue. Test splitting shares them across machines, so the whole run finishes sooner.
+- The same set-up, every time. Caching keeps the files a run needs, so they are not downloaded again for each run.
+- Bad news that comes late. Fail fast stops a run early after several failures in a row, so the team can fix the problem sooner.
+
+The official docs list [all the key features of HyperExecute](https://www.testmuai.com/support/docs/key-features-of-hyperexecute/).
+
 I grew with the product. I became Director of Product Management in October 2024 and VP of Product Management in December 2025, leading our enterprise products.
 
 ### Impact
