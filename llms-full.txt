@@ -606,6 +606,10 @@ Timble Paperless Attendance replaced the paper register with a phone app. Studen
 
 I was Co-Founder and CTO of Timble Technologies from March 2017 to April 2021. I built its engineering and product systems from the ground up, and co-led this product as it scaled.
 
+### How it began
+
+It began at IIT Delhi as a [Bluetooth system, covered by Catch News](https://www.catchnews.com/science-technology/from-iit-delhi-5-innovations-that-can-change-our-lives-1461429295.html), and grew into the Timble app.
+
 ### The problem
 
 Taking attendance is a small job that comes round in every class. On paper, a teacher calls out names or passes a sheet along the rows, and someone has to keep the records in order afterwards. A sheet also makes it easy to sign for a friend who is not there.
