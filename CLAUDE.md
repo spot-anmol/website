@@ -39,7 +39,7 @@ Anmol Gupta's personal site: hand-written static HTML, CSS and vanilla JS. No fr
 
 1. Copy a file in `posts/`. Change `<title>` (ends with "Anmol Gupta"), the description (50 to 170 characters), the `og:` tags, `h1`, date and the `.prose` body.
 2. Save its photo as `assets/images/posts/<post name>.jpg` (about 1080px wide, under 150 KB) with `width` and `height` on the `img`. Add an `li` to `pages/blog.html`, newest first.
-3. Writing in `index.html` shows three posts the owner chose, not the three newest. Change them only if asked.
+3. Writing in `index.html` shows posts the owner chose: two TestMu AI blog articles (linked to the originals, also first in `pages/blog.html`) and three older posts. Change them only if asked.
 
 ## Adding a selected work page
 

@@ -139,6 +139,18 @@ Co-Founder, Student Eduventures
 
 ### Writing
 
+#### [Claude Evals: How build-eval and hillclimb Work](https://www.testmuai.com/blog/claude-evals/)
+
+Your AI agent’s test score went up. How to tell whether the agent is really better. On the TestMu AI blog.
+
+December 16, 2026
+
+#### [Geopatriation for AI: Move the Workload, Prove the Agent](https://www.testmuai.com/blog/geopatriation-ai-agents/)
+
+Moving an AI agent to a sovereign cloud can change how it behaves. How to check it before go-live. On the TestMu AI blog.
+
+December 16, 2026
+
 #### [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html)
 
 Organise, communicate, delegate: how to clear up ambiguity across many stakeholders.
@@ -396,7 +408,10 @@ A failed test does not always mean a broken product. The test itself or the mach
 
 ### Impact
 
-Tests that finish sooner let teams release sooner. Many customers shortened their deployment cycles this way, and in some cases their tests ran up to 70% faster.
+Tests that finish sooner let teams release sooner. Many customers shortened their deployment cycles this way. Two have told their stories in public:
+
+- Boomi cut its test runs [from 9.5 hours to 2](https://www.testmuai.com/customers/boomi/), and now runs three times as many tests.
+- Bajaj Finserv’s Head of QA [told Microsoft](https://techcommunity.microsoft.com/blog/marketplace-blog/customer-review-testmu-ai-hyperexecute-is-a-game-changer/4499195) that each test cycle became 5 hours shorter.
 
 HyperExecute is also the platform behind the largest enterprise deal at LambdaTest. LambdaTest became TestMu AI in January 2026.
 
@@ -664,9 +679,21 @@ Source: https://spot-anmol.github.io/website/pages/blog.html
 
 ## Writing
 
-Short notes on product management, productivity and building things.
+Short notes on AI agents, product management, productivity and building things.
 
 ### Notes
+
+#### [Claude Evals: How build-eval and hillclimb Work](https://www.testmuai.com/blog/claude-evals/)
+
+Your AI agent’s test score went up. How to tell whether the agent is really better. On the TestMu AI blog.
+
+December 16, 2026
+
+#### [Geopatriation for AI: Move the Workload, Prove the Agent](https://www.testmuai.com/blog/geopatriation-ai-agents/)
+
+Moving an AI agent to a sovereign cloud can change how it behaves. How to check it before go-live. On the TestMu AI blog.
+
+December 16, 2026
 
 #### [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html)
 

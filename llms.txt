@@ -20,7 +20,7 @@
 
 ## Writing
 
-- [Writing](https://spot-anmol.github.io/website/pages/blog.html): Notes on product management, productivity and building things, by Anmol Gupta.
+- [Writing](https://spot-anmol.github.io/website/pages/blog.html): Notes on AI agents, product management, productivity and building things, by Anmol Gupta.
 - [Remote Product Management](https://spot-anmol.github.io/website/posts/remote-product-management.html): Organise, communicate, delegate: three steps for remote product management, and how to clear up ambiguity across many stakeholders.
 - [Influencing Without Authority](https://spot-anmol.github.io/website/posts/influencing-without-authority.html): PMs don't have authority over people the way a CEO does — here's how to get things done anyway: build relationships, align incentives, escalate, and be creative.
 - [Tips & Tricks Beyond Textbooks](https://spot-anmol.github.io/website/posts/tips-and-tricks-product-management.html): Product management tips beyond the textbooks, shared by Microsoft product leader Vishal Anil — across People, Process and Technology.
